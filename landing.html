@@ -229,7 +229,7 @@
     /* Stats Luxury Bar */
     .stats-bar {
       margin-top: 58px;
-      display: grid; grid-template-columns: repeat(4, 1fr);
+      display: grid; grid-template-columns: repeat(5, 1fr);
       background: rgba(14, 24, 40, 0.75);
       border: 1px solid var(--border-gold);
       border-radius: 20px;
@@ -489,6 +489,10 @@
           <div class="stat-label">녹화·캡처 및 휴대폰 촬영 즉시 블랙아웃</div>
         </div>
         <div class="stat-item">
+          <div class="stat-num">반경 15m</div>
+          <div class="stat-label">강사 PC 1대 강의실 BLE 스마트안경 레이더 탐지</div>
+        </div>
+        <div class="stat-item">
           <div class="stat-num">15종+</div>
           <div class="stat-label">오캠·반디캠·OBS·알캡처 상시 감시</div>
         </div>
@@ -631,6 +635,7 @@
             <button class="sim-tab" onclick="setSim(1)">🔴 오캠·알캡처 녹화 시도</button>
             <button class="sim-tab" onclick="setSim(2)">📱 스마트폰 촬영 &amp; AI 커닝</button>
             <button class="sim-tab" onclick="setSim(3)">🚫 웹캠 스티커 가림 감지</button>
+            <button class="sim-tab" onclick="setSim(4)">📡 반경 15m 강의실 BLE 레이더</button>
           </div>
         </div>
 
@@ -724,6 +729,15 @@
         html: `<div style="font-size:2.6rem;margin-bottom:8px">⚠️ ⏱️ 59초</div>
                <h3 style="font-size:1.45rem;color:#ff8096;margin-bottom:8px">1차 경고: 웹캠 렌즈 가림이 감지되었습니다!</h3>
                <p style="color:#fecdd3;font-size:0.95rem">60초 이내에 렌즈 덮개를 열고 착석하지 않으면<br />Zoom 강의실·시험장에서 자동으로 퇴출 처리됩니다.</p>`
+      },
+      {
+        locked: true,
+        tag: "📡 CLASSROOM BLE RADAR : 15M SCAN ACTIVE",
+        title: "강사 PC 1대로 반경 15m 강의실 AI 스마트안경 실시간 레이더 탐지!",
+        desc: "별도 장비 없이 강사 PC 내장 블루투스(BLE)로 페어링 없이 반경 10~15m 내 AI 스마트안경(Ray-Ban Meta, XREAL, Rokid 등) 신호와 추정 거리를 실시간 경보합니다.",
+        html: `<div style="font-size:2.5rem;margin-bottom:8px">📡 🕶️ 🚨</div>
+               <h3 style="font-size:1.42rem;color:#34d399;margin-bottom:8px">반경 15m 강의실 레이더 경보: AI 스마트안경 감지!</h3>
+               <p style="color:#a7f3d0;font-size:0.94rem">🔴 Ray-Ban Meta Smart Glasses — 추정 거리 <strong>약 3.2m</strong> (-68 dBm)<br />✓ 페어링 없이 BLE 신호 실시간 스캔 + 경고음·데스크톱 알림 발송</p>`
       }
     ];
 
@@ -778,12 +792,12 @@
       },
       {
         minDuration: 8000,
-        badge: "SCENE 03 · 오프라인 노트북 & 온라인 시험 AI 부정행위 차단",
-        title: "스마트폰 촬영 즉시 잠금 + 눈에 안 보이는 'AI 교란 암호'",
-        sub: "폰 카메라를 드는 순간 화면이 꺼지고, 사진을 찍어 AI에 넣어도 문제를 읽지 못해 커닝이 불가능합니다",
-        sub1: "스마트폰 카메라를 드는 즉시 시험지 화면이 꺼지고,",
-        sub2: "비가시 AI 교란 기술로 사진을 찍어도 AI가 문제를 풀지 못합니다.",
-        clauses: ["스마트폰 카메라를 드는 즉시 시험지 화면이 꺼지고,", "눈에 안 보이는 AI 교란 기술로, 사진을 찍어도 AI가 문제를 풀지 못합니다."],
+        badge: "SCENE 03 · 반경 15m 강의실 BLE 레이더 & AI 시험 커닝 차단",
+        title: "반경 15m AI 안경 레이더 탐지 + 비가시 'AI 교란 암호'",
+        sub: "강사 PC 1대로 반경 15m 내 AI 스마트안경 신호를 탐지하고, 사진을 찍어 AI에 넣어도 풀이를 거부하게 만듭니다",
+        sub1: "강사 PC 1대로 반경 15미터 내 AI 스마트안경 신호를 실시간 탐지하고,",
+        sub2: "비가시 AI 교란 기술로 시험지를 찍어도 AI가 문제를 풀지 못합니다.",
+        clauses: ["강사 피씨 한 대로 반경 15미터 내 에이아이 스마트안경 신호를 실시간 탐지하고,", "눈에 안 보이는 에이아이 교란 기술로, 사진을 찍어도 문제를 풀지 못합니다."],
         img: imgExam
       },
       {
