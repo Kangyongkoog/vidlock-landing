@@ -3,18 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>VIDLOCK(비디락) — Zoom 실시간 강의 녹화 차단 & AI 시험 부정행위 방지 SaaS | WaFull AI</title>
-  <meta name="description" content="오캠·OBS·알캡처 실행 즉시 1초 블랙아웃! 스마트폰 촬영 웹캠 AI 감지, 비가시 AI 시험 커닝 교란, 웹캠 렌즈 가림 60초 자동 퇴출까지. 기존 Zoom 링크 그대로 사용하는 실시간 보안 솔루션 비디락(VIDLOCK)." />
+  <title>VIDLOCK(비디락) — 프리미엄 Zoom 실시간 강의 유출 차단 & AI 시험 감독 솔루션 | WaFull AI</title>
+  <meta name="description" content="오캠·OBS·알캡처 실행 즉시 1초 블랙아웃! 스마트폰 촬영 웹캠 AI 감지, 비가시 AI 시험 커닝 교란, 웹캠 렌즈 가림 60초 자동 퇴출까지. 기존 Zoom 링크 그대로 사용하는 프리미엄 보안 솔루션 비디락(VIDLOCK)." />
   <meta name="keywords" content="비디락, VIDLOCK, 줌 녹화 차단, Zoom 화면 캡처 방지, 온라인 시험 부정행위 방지, AI 커닝 차단, 스마트안경 부정행위, 학원 강의 유출 방지, 와풀AI, WaFull AI" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://vidlock.3solve.kr/landing.html" />
 
-  <!-- Open Graph (카카오톡, 네이버, SNS 공유 최적화) -->
+  <!-- Open Graph -->
   <meta property="og:type" content="website" />
   <meta property="og:title" content="VIDLOCK(비디락) — 줌 강의 녹화 유출 & AI 시험 부정행위 실시간 차단" />
   <meta property="og:description" content="녹화 프로그램 감지 즉시 1초 블랙아웃! 스마트폰 촬영 차단 & 비가시 AI 시험 교란 기술. 지금 1주일 무료 체험(0원) 신청 시 프로그램과 체험키를 문자로 즉시 보내드립니다." />
   <meta property="og:url" content="https://vidlock.3solve.kr/landing.html" />
   <meta property="og:site_name" content="VIDLOCK by WaFull AI" />
+  <meta property="og:image" content="https://vidlock.3solve.kr/vidlock-hero.jpg" />
 
   <!-- 구글·네이버 SEO 구조화 데이터 (JSON-LD) -->
   <script type="application/ld+json">
@@ -44,280 +45,584 @@
 
   <style>
     :root {
-      --bg: #060b14;
-      --bg-card: #0e1826;
-      --bg-glass: rgba(14, 24, 38, 0.78);
+      --bg-deep: #04070d;
+      --bg-navy: #09111e;
+      --bg-card: rgba(14, 24, 40, 0.85);
+      --gold: #f3cf7a;
+      --gold-deep: #d4a843;
+      --emerald: #10b981;
+      --emerald-glow: #34d399;
       --teal: #0d9f8c;
-      --teal-bright: #10b981;
-      --blue: #3b82f6;
-      --accent: #6ee7b7;
       --danger: #ff3b5c;
-      --warn: #f59e0b;
       --text: #f8fafc;
-      --text-sub: #94a3b8;
-      --border: rgba(148, 163, 184, 0.16);
+      --text-muted: #94a3b8;
+      --border-glass: rgba(255, 255, 255, 0.11);
+      --border-gold: rgba(243, 207, 122, 0.35);
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
     body {
       font-family: 'Pretendard', 'Malgun Gothic', -apple-system, sans-serif;
-      background: var(--bg);
+      background: var(--bg-deep);
       color: var(--text);
-      line-height: 1.6;
+      line-height: 1.65;
       overflow-x: hidden;
     }
     a { color: inherit; text-decoration: none; }
-    .container { width: min(1160px, calc(100% - 40px)); margin: 0 auto; }
+    .container { width: min(1240px, calc(100% - 40px)); margin: 0 auto; }
 
-    /* Top Sticky SaaS Navigation */
+    /* Luxury Top Navbar */
     .navbar {
-      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
-      background: rgba(6, 11, 20, 0.85);
-      backdrop-filter: blur(14px);
-      border-bottom: 1px solid var(--border);
-      padding: 15px 0;
+      position: fixed; top: 0; left: 0; right: 0; z-index: 200;
+      background: rgba(4, 7, 13, 0.86);
+      backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--border-glass);
+      padding: 14px 0;
     }
     .nav-inner {
-      display: flex; align-items: center; justify-content: space-between;
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
     }
     .brand {
-      display: flex; align-items: center; gap: 10px;
-      font-size: 1.35rem; font-weight: 900; letter-spacing: -0.03em;
+      display: flex; align-items: center; gap: 12px;
+      font-size: 1.45rem; font-weight: 900; letter-spacing: -0.04em;
     }
-    .brand-badge {
-      font-size: 0.72rem; font-weight: 700; padding: 3px 9px;
-      border-radius: 999px; background: rgba(16, 185, 129, 0.18);
-      color: var(--accent); border: 1px solid rgba(16, 185, 129, 0.35);
-    }
-    .nav-links {
-      display: flex; align-items: center; gap: 22px; font-size: 0.94rem; font-weight: 600; color: var(--text-sub);
-    }
-    .nav-links a:hover { color: #fff; }
-    .btn-go {
-      display: inline-flex; align-items: center; gap: 8px;
-      background: linear-gradient(135deg, #0d9f8c, #2563eb);
-      color: #fff; font-weight: 800; font-size: 0.95rem;
-      padding: 11px 22px; border-radius: 999px;
-      box-shadow: 0 8px 25px rgba(13, 159, 140, 0.35);
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
-      cursor: pointer; border: none;
-    }
-    .btn-go:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 12px 32px rgba(13, 159, 140, 0.55);
-    }
-
-    /* Hero Section */
-    .hero {
-      padding: 145px 0 85px;
-      background:
-        radial-gradient(ellipse 70% 50% at 50% 0%, rgba(13, 159, 140, 0.25), transparent 65%),
-        radial-gradient(ellipse 50% 40% at 85% 30%, rgba(59, 130, 246, 0.16), transparent 60%);
-      text-align: center;
-    }
-    .hero-pill {
-      display: inline-flex; align-items: center; gap: 8px;
-      padding: 7px 18px; border-radius: 999px;
-      background: rgba(13, 159, 140, 0.16);
-      border: 1px solid rgba(110, 231, 183, 0.35);
-      color: var(--accent); font-size: 0.9rem; font-weight: 700;
-      margin-bottom: 24px;
-    }
-    .hero h1 {
-      font-size: clamp(2.1rem, 4.6vw, 3.6rem);
-      font-weight: 900; letter-spacing: -0.04em; line-height: 1.22;
-      max-width: 17em; margin: 0 auto 20px;
-    }
-    .hero h1 span {
-      background: linear-gradient(120deg, #6ee7b7 0%, #38bdf8 100%);
+    .brand-logo {
+      background: linear-gradient(135deg, #ffffff 0%, #f3cf7a 55%, #34d399 100%);
       -webkit-background-clip: text; background-clip: text; color: transparent;
     }
-    .hero-sub {
-      font-size: clamp(1.02rem, 1.8vw, 1.22rem);
-      color: var(--text-sub); max-width: 44em; margin: 0 auto 36px;
+    .brand-tag {
+      font-size: 0.72rem; font-weight: 800; padding: 4px 10px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, rgba(243,207,122,0.18), rgba(16,185,129,0.18));
+      border: 1px solid var(--border-gold);
+      color: var(--gold);
     }
-    .hero-cta-group {
-      display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; margin-bottom: 24px;
+    .nav-menu {
+      display: flex; align-items: center; gap: 26px;
+      font-size: 0.95rem; font-weight: 600; color: #cbd5e1;
     }
-    .btn-hero-main {
+    .nav-menu a:hover { color: var(--gold); }
+    .nav-btns { display: flex; align-items: center; gap: 10px; }
+    .btn-luxury {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      background: linear-gradient(135deg, #10b981 0%, #0d9f8c 50%, #059669 100%);
+      color: #fff; font-weight: 800; font-size: 0.96rem;
+      padding: 11px 24px; border-radius: 999px;
+      border: 1px solid rgba(243, 207, 122, 0.45);
+      box-shadow: 0 10px 30px rgba(16, 185, 129, 0.35);
+      transition: all 0.22s ease; cursor: pointer;
+    }
+    .btn-luxury:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 38px rgba(16, 185, 129, 0.55);
+    }
+
+    /* Hero Section with 2-Column Split & High-End Photo Card */
+    .hero {
+      position: relative;
+      padding: 135px 0 80px;
+      background:
+        radial-gradient(ellipse 65% 55% at 25% 15%, rgba(16, 185, 129, 0.22), transparent 65%),
+        radial-gradient(ellipse 55% 50% at 80% 25%, rgba(243, 207, 122, 0.14), transparent 65%),
+        linear-gradient(180deg, #04070d 0%, #091322 60%, #050a12 100%);
+      overflow: hidden;
+    }
+    .hero-grid {
+      display: grid; grid-template-columns: 1.08fr 0.92fr;
+      gap: 44px; align-items: center;
+    }
+    .crest-pill {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 7px 16px; border-radius: 999px;
+      background: rgba(243, 207, 122, 0.12);
+      border: 1px solid var(--border-gold);
+      color: var(--gold); font-size: 0.86rem; font-weight: 800;
+      margin-bottom: 20px;
+    }
+    .hero h1 {
+      font-size: clamp(2.15rem, 4.1vw, 3.35rem);
+      font-weight: 900; letter-spacing: -0.04em; line-height: 1.22;
+      margin-bottom: 20px;
+    }
+    .hero h1 .gold-txt {
+      background: linear-gradient(120deg, #fff6d6 0%, #f3cf7a 45%, #34d399 100%);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    .hero-desc {
+      font-size: 1.1rem; color: #cbd5e1; margin-bottom: 28px; max-width: 36em;
+    }
+    .hero-actions {
+      display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 24px;
+    }
+    .btn-gold-cta {
       display: inline-flex; align-items: center; gap: 10px;
-      background: linear-gradient(135deg, #10b981 0%, #0d9f8c 50%, #2563eb 100%);
-      color: #fff; font-size: 1.15rem; font-weight: 800;
-      padding: 18px 36px; border-radius: 999px;
-      box-shadow: 0 16px 40px rgba(16, 185, 129, 0.38);
+      background: linear-gradient(135deg, #f3cf7a 0%, #d4a843 100%);
+      color: #060b14; font-size: 1.12rem; font-weight: 900;
+      padding: 17px 32px; border-radius: 999px;
+      box-shadow: 0 16px 40px rgba(243, 207, 122, 0.32);
       transition: all 0.22s ease;
     }
-    .btn-hero-main:hover {
+    .btn-gold-cta:hover {
       transform: translateY(-3px) scale(1.02);
-      box-shadow: 0 20px 48px rgba(16, 185, 129, 0.55);
+      box-shadow: 0 22px 50px rgba(243, 207, 122, 0.5);
     }
-    .btn-hero-sub {
+    .btn-glass-cta {
       display: inline-flex; align-items: center; gap: 8px;
-      background: rgba(255, 255, 255, 0.07);
-      border: 1px solid rgba(255, 255, 255, 0.22);
-      color: #fff; font-size: 1.08rem; font-weight: 700;
-      padding: 18px 30px; border-radius: 999px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      color: #fff; font-size: 1.05rem; font-weight: 700;
+      padding: 17px 26px; border-radius: 999px;
       transition: all 0.2s ease;
     }
-    .btn-hero-sub:hover { background: rgba(255, 255, 255, 0.14); transform: translateY(-2px); }
+    .btn-glass-cta:hover { background: rgba(255, 255, 255, 0.16); transform: translateY(-2px); }
 
-    .sms-banner {
-      display: inline-block;
-      background: rgba(13, 159, 140, 0.18);
-      border: 1.5px solid #10b981;
-      color: #a7f3d0;
-      padding: 12px 24px;
-      border-radius: 12px;
-      font-weight: 700;
-      font-size: 0.98rem;
-      margin-bottom: 48px;
+    .sms-notice-box {
+      background: linear-gradient(90deg, rgba(16,185,129,0.2), rgba(243,207,122,0.12));
+      border-left: 4px solid var(--gold);
+      border-radius: 10px;
+      padding: 13px 18px;
+      font-size: 0.95rem;
+      color: #e2e8f0;
+    }
+    .sms-notice-box strong { color: var(--gold); }
+
+    /* Hero Right Visual Frame */
+    .hero-showcase-frame {
+      position: relative;
+      border-radius: 24px;
+      padding: 12px;
+      background: linear-gradient(145deg, rgba(243,207,122,0.35), rgba(16,185,129,0.35), rgba(255,255,255,0.05));
+      box-shadow: 0 30px 80px rgba(0, 0, 0, 0.75);
+    }
+    .hero-img-wrap {
+      position: relative;
+      border-radius: 18px;
+      overflow: hidden;
+      background: #071320;
+      aspect-ratio: 16 / 10;
+    }
+    .hero-img-wrap img {
+      width: 100%; height: 100%; object-fit: cover; display: block;
+      transition: transform 0.6s ease;
+    }
+    .hero-showcase-frame:hover .hero-img-wrap img {
+      transform: scale(1.04);
+    }
+    .floating-badge {
+      position: absolute;
+      background: rgba(6, 12, 22, 0.9);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--border-gold);
+      padding: 10px 16px;
+      border-radius: 14px;
+      font-size: 0.82rem;
+      font-weight: 800;
+      box-shadow: 0 14px 32px rgba(0,0,0,0.6);
+      display: flex; align-items: center; gap: 8px;
+    }
+    .fb-top { top: -16px; right: 20px; color: var(--gold); }
+    .fb-bottom { bottom: -16px; left: 20px; color: var(--emerald-glow); border-color: rgba(16,185,129,0.5); }
+
+    /* Stats Luxury Bar */
+    .stats-bar {
+      margin-top: 58px;
+      display: grid; grid-template-columns: repeat(4, 1fr);
+      background: rgba(14, 24, 40, 0.75);
+      border: 1px solid var(--border-gold);
+      border-radius: 20px;
+      padding: 24px 18px;
+      text-align: center;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+    }
+    .stat-item { border-right: 1px solid var(--border-glass); padding: 0 12px; }
+    .stat-item:last-child { border-right: none; }
+    .stat-num {
+      font-size: 1.9rem; font-weight: 900;
+      background: linear-gradient(120deg, #f3cf7a, #34d399);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    .stat-label { font-size: 0.88rem; color: var(--text-muted); font-weight: 600; margin-top: 4px; }
+
+    /* Embedded Cinema Video Section */
+    .video-section {
+      padding: 96px 0 70px;
+      background: linear-gradient(180deg, #050a12 0%, #0a1526 50%, #050a12 100%);
+    }
+    .sec-head { text-align: center; margin-bottom: 42px; }
+    .sec-eyebrow {
+      display: inline-block; color: var(--gold); font-size: 0.82rem;
+      font-weight: 800; letter-spacing: 0.15em; text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+    .sec-title {
+      font-size: clamp(1.8rem, 3.4vw, 2.65rem);
+      font-weight: 900; letter-spacing: -0.03em; margin-bottom: 12px;
+    }
+    .sec-sub { color: var(--text-muted); font-size: 1.05rem; max-width: 42em; margin: 0 auto; }
+
+    .cinema-box {
+      background: #07111e;
+      border: 2px solid var(--border-gold);
+      border-radius: 24px;
+      padding: 22px;
+      box-shadow: 0 32px 90px rgba(0, 0, 0, 0.8);
+    }
+    .cinema-toolbar {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+      gap: 12px; margin-bottom: 16px; padding-bottom: 14px;
+      border-bottom: 1px solid var(--border-glass);
+    }
+    .cinema-controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    .btn-vid {
+      padding: 9px 18px; border-radius: 999px; border: 1px solid var(--border-gold);
+      background: rgba(243, 207, 122, 0.14); color: var(--gold);
+      font-weight: 800; font-size: 0.9rem; cursor: pointer; font-family: inherit;
+      transition: all 0.18s ease;
+    }
+    .btn-vid:hover, .btn-vid.on {
+      background: var(--gold); color: #050a12;
+    }
+    .scene-pills { display: flex; flex-wrap: wrap; gap: 6px; }
+    .scene-pill {
+      padding: 6px 13px; border-radius: 8px; background: rgba(255,255,255,0.05);
+      color: var(--text-muted); font-size: 0.82rem; font-weight: 700; cursor: pointer;
+      border: 1px solid transparent;
+    }
+    .scene-pill.active {
+      background: rgba(16,185,129,0.22); color: #6ee7b7; border-color: #10b981;
+    }
+    #promoCanvas {
+      width: 100%; aspect-ratio: 16 / 9; border-radius: 16px;
+      background: #050d18; display: block;
+      border: 1px solid rgba(159, 232, 220, 0.22);
+    }
+
+    /* 3-Photo High-Resolution Visual Showcase Section */
+    .gallery-section { padding: 85px 0; }
+    .gallery-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px;
+    }
+    .photo-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-glass);
+      border-radius: 22px;
+      overflow: hidden;
+      box-shadow: 0 22px 55px rgba(0,0,0,0.55);
+      transition: transform 0.28s ease, border-color 0.28s ease;
+      display: flex; flex-direction: column;
+    }
+    .photo-card:hover {
+      transform: translateY(-8px);
+      border-color: var(--gold);
+    }
+    .photo-thumb {
+      position: relative; aspect-ratio: 16 / 10; overflow: hidden; background: #081220;
+    }
+    .photo-thumb img {
+      width: 100%; height: 100%; object-fit: cover; display: block;
+      transition: transform 0.5s ease;
+    }
+    .photo-card:hover .photo-thumb img { transform: scale(1.06); }
+    .photo-badge {
+      position: absolute; top: 14px; left: 14px;
+      padding: 5px 13px; border-radius: 999px;
+      background: rgba(4, 7, 13, 0.85);
+      border: 1px solid var(--border-gold);
+      color: var(--gold); font-size: 0.76rem; font-weight: 800;
+      backdrop-filter: blur(8px);
+    }
+    .photo-body { padding: 26px 24px; flex: 1; display: flex; flex-direction: column; justify-content: space-between; }
+    .photo-body h3 { font-size: 1.28rem; font-weight: 800; margin-bottom: 10px; color: #fff; }
+    .photo-body p { font-size: 0.94rem; color: var(--text-muted); margin-bottom: 18px; }
+    .photo-points {
+      list-style: none; border-top: 1px solid var(--border-glass); padding-top: 14px;
+      font-size: 0.88rem; color: #a7f3d0; display: flex; flex-direction: column; gap: 6px;
     }
 
     /* Interactive 3-Second Live Simulator */
+    .sim-section { padding: 40px 0 90px; }
     .sim-box {
-      background: var(--bg-card);
-      border: 1px solid rgba(110, 231, 183, 0.28);
-      border-radius: 22px;
-      padding: 28px;
+      background: linear-gradient(145deg, #0b1626, #07121e);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      border-radius: 24px;
+      padding: 32px;
       box-shadow: 0 28px 70px rgba(0, 0, 0, 0.65);
-      text-align: left;
     }
     .sim-header {
       display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: center;
-      padding-bottom: 18px; border-bottom: 1px solid var(--border); margin-bottom: 22px;
+      padding-bottom: 20px; border-bottom: 1px solid var(--border-glass); margin-bottom: 24px;
     }
     .sim-tabs { display: flex; flex-wrap: wrap; gap: 8px; }
     .sim-tab {
-      padding: 9px 16px; border-radius: 10px; border: 1px solid var(--border);
-      background: rgba(255,255,255,0.04); color: var(--text-sub);
-      font-weight: 700; font-size: 0.88rem; cursor: pointer; font-family: inherit;
+      padding: 10px 18px; border-radius: 12px; border: 1px solid var(--border-glass);
+      background: rgba(255,255,255,0.04); color: var(--text-muted);
+      font-weight: 800; font-size: 0.9rem; cursor: pointer; font-family: inherit;
       transition: all 0.18s ease;
     }
     .sim-tab.active {
-      background: rgba(16, 185, 129, 0.2); border-color: #10b981; color: #6ee7b7;
+      background: rgba(16, 185, 129, 0.22); border-color: #10b981; color: #6ee7b7;
     }
     .sim-stage {
-      display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 22px; align-items: stretch;
+      display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 24px; align-items: stretch;
     }
     .sim-screen {
-      background: #050a12; border-radius: 16px; border: 2px solid #10b981;
-      padding: 28px; min-height: 270px; display: flex; flex-direction: column;
+      background: #050a12; border-radius: 18px; border: 2px solid #10b981;
+      padding: 32px; min-height: 280px; display: flex; flex-direction: column;
       justify-content: center; align-items: center; text-align: center; position: relative;
       transition: all 0.25s ease;
     }
-    .sim-screen.locked {
-      background: #020305; border-color: var(--danger);
-    }
+    .sim-screen.locked { background: #020305; border-color: var(--danger); }
     .sim-watermark {
-      position: absolute; inset: 14px; pointer-events: none;
+      position: absolute; inset: 16px; pointer-events: none;
       display: flex; flex-direction: column; justify-content: space-between;
-      font-family: monospace; font-size: 0.78rem; color: rgba(159, 232, 220, 0.22);
+      font-family: monospace; font-size: 0.8rem; color: rgba(159, 232, 220, 0.22);
       text-align: left;
     }
     .sim-info {
-      background: rgba(255,255,255,0.03); border-radius: 16px; padding: 24px;
-      border: 1px solid var(--border); display: flex; flex-direction: column; justify-content: space-between;
+      background: rgba(255,255,255,0.03); border-radius: 18px; padding: 26px;
+      border: 1px solid var(--border-glass); display: flex; flex-direction: column; justify-content: space-between;
     }
 
-    /* 4 Pillars Grid */
-    .section { padding: 84px 0; }
-    .section-head { text-align: center; margin-bottom: 48px; }
-    .section-tag {
-      color: var(--accent); font-size: 0.82rem; font-weight: 800;
-      letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 10px;
+    /* Grand Royal CTA Banner */
+    .grand-cta {
+      background:
+        radial-gradient(circle at 80% 20%, rgba(243,207,122,0.22), transparent 55%),
+        linear-gradient(135deg, #0c2235 0%, #072d29 100%);
+      border: 2px solid var(--gold);
+      border-radius: 28px;
+      padding: 58px 36px;
+      text-align: center;
+      margin-bottom: 85px;
+      box-shadow: 0 30px 80px rgba(0,0,0,0.75);
     }
-    .section-title {
-      font-size: clamp(1.65rem, 3.2vw, 2.4rem); font-weight: 900; letter-spacing: -0.03em;
+    .grand-cta h2 {
+      font-size: clamp(1.75rem, 3.2vw, 2.5rem); font-weight: 900; margin-bottom: 14px;
     }
-    .grid-4 {
-      display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px;
+    .grand-cta p {
+      color: #e2e8f0; font-size: 1.08rem; max-width: 40em; margin: 0 auto 30px;
     }
-    .card {
-      background: var(--bg-card); border: 1px solid var(--border);
-      border-radius: 18px; padding: 26px 22px;
-      transition: transform 0.2s ease, border-color 0.2s ease;
-    }
-    .card:hover { transform: translateY(-4px); border-color: #10b981; }
-    .card-icon {
-      width: 48px; height: 48px; border-radius: 12px;
-      background: rgba(16, 185, 129, 0.15); display: flex;
-      align-items: center; justify-content: center; font-size: 1.5rem; margin-bottom: 16px;
-    }
-    .card h3 { font-size: 1.15rem; font-weight: 800; margin-bottom: 10px; }
-    .card p { font-size: 0.92rem; color: var(--text-sub); }
-
-    /* Bottom CTA Banner */
-    .cta-banner {
-      background: linear-gradient(135deg, #0d283a 0%, #093833 100%);
-      border: 2px solid #10b981; border-radius: 24px;
-      padding: 52px 32px; text-align: center; margin: 20px 0 80px;
-      box-shadow: 0 24px 60px rgba(16, 185, 129, 0.18);
-    }
-    .cta-banner h2 {
-      font-size: clamp(1.6rem, 3vw, 2.3rem); font-weight: 900; margin-bottom: 14px;
-    }
-    .cta-banner p { color: #cbd5e1; font-size: 1.05rem; margin-bottom: 28px; }
 
     footer {
-      border-top: 1px solid var(--border); padding: 32px 0;
-      font-size: 0.86rem; color: var(--text-sub); text-align: center;
+      border-top: 1px solid var(--border-glass); padding: 36px 0;
+      font-size: 0.88rem; color: var(--text-muted); text-align: center;
+      background: #020408;
     }
 
-    @media (max-width: 960px) {
-      .sim-stage, .grid-4 { grid-template-columns: 1fr; }
-      .nav-links { display: none; }
+    @media (max-width: 980px) {
+      .hero-grid, .gallery-grid, .sim-stage { grid-template-columns: 1fr; }
+      .stats-bar { grid-template-columns: repeat(2, 1fr); gap: 18px; }
+      .nav-menu { display: none; }
     }
   </style>
 </head>
 <body>
 
-  <!-- 상단 네비게이션 -->
+  <!-- 상단 프리미엄 네비게이션 -->
   <header class="navbar">
     <div class="container nav-inner">
       <a href="landing.html" class="brand">
-        <span>🛡️ VIDLOCK</span>
-        <span class="brand-badge">WaFull AI v1.6</span>
+        <span>🛡️</span>
+        <span class="brand-logo">VIDLOCK</span>
+        <span class="brand-tag">WaFull AI Enterprise</span>
       </a>
-      <nav class="nav-links">
-        <a href="#features">4대 보안 기술</a>
-        <a href="#simulator">실시간 차단 체험</a>
-        <a href="manual.html">사용 설명서</a>
-        <a href="index.html#offer">요금제 · 0원 체험</a>
+      <nav class="nav-menu">
+        <a href="#video-showcase">🎬 홍보 영상 보기</a>
+        <a href="#visual-gallery">📸 실제 방어 화보</a>
+        <a href="#simulator">⚡ 실시간 차단 체험</a>
+        <a href="manual.html">📖 사용 설명서</a>
+        <a href="index.html#offer">💎 요금제 · 0원 체험</a>
       </nav>
-      <a href="index.html" class="btn-go">🚀 메인 대시보드 이동 ➔</a>
+      <div class="nav-btns">
+        <a href="index.html" class="btn-luxury">🚀 메인 대시보드(index.html) 입장 ➔</a>
+      </div>
     </div>
   </header>
 
-  <!-- 히어로 영역 -->
+  <!-- 1. 히어로 영역 (고화질 화보 + 골드·에메랄드 프리미엄 디자인) -->
   <section class="hero">
     <div class="container">
-      <div class="hero-pill">✨ 기존 Zoom 링크 그대로 · 수강생 인원 무제한 무료</div>
-      <h1>피땀 흘려 만든 줌 강의와 시험지,<br /><span>1초 만에 실시간으로 잠급니다.</span></h1>
-      <p class="hero-sub">
-        오캠·알캡처 녹화 시도시 즉시 화면 블랙아웃! 스마트폰 촬영 웹캠 AI 감지부터<br />
-        눈에 안 보이는 비가시 AI 시험 커닝 교란, 웹캠 스티커 가림 60초 자동 퇴출까지 하나로 해결하세요.
-      </p>
+      <div class="hero-grid">
+        <div>
+          <div class="crest-pill">
+            🏆 특허 출원 &amp; 한국저작권위원회 등록 완료 (제2026-020961호)
+          </div>
+          <h1>
+            당신의 소중한 줌 강의와 시험지,<br />
+            <span class="gold-txt">단 1초의 유출도 허락하지 않습니다.</span>
+          </h1>
+          <p class="hero-desc">
+            오캠·OBS·알캡처 실행 즉시 <strong>1초 만에 화면 블랙아웃!</strong><br />
+            스마트폰 촬영 웹캠 AI 감지와 <strong>비가시 AI 시험 커닝 교란</strong>, 웹캠 스티커 가림 <strong>60초 자동 퇴출</strong>까지 기존 Zoom 링크 그대로 완벽하게 보호합니다.
+          </p>
 
-      <div class="hero-cta-group">
-        <a href="index.html" class="btn-hero-main">🚀 지금 메인 화면(대시보드)으로 이동하기 ➔</a>
-        <a href="index.html#subscribe" class="btn-hero-sub">🎁 1주일 0원 무료 체험 신청</a>
+          <div class="hero-actions">
+            <a href="index.html" class="btn-gold-cta">🚀 메인 대시보드 화면(index.html) 바로가기 ➔</a>
+            <a href="#video-showcase" class="btn-glass-cta" onclick="startPromoVideo(true)">🎬 30초 홍보 영상 재생</a>
+          </div>
+
+          <div class="sms-notice-box">
+            🎁 <strong>[출시 기념 1주일 0원 무료 체험]</strong> 신청만 남기시면 <strong>강사용·학생용 프로그램과 1주일 정품 체험 키</strong>를 문자로 바로 보내드립니다!
+          </div>
+        </div>
+
+        <!-- 우측 고화질 제품 대표 비주얼 프레임 -->
+        <div class="hero-showcase-frame">
+          <div class="floating-badge fb-top">👑 호스트 내 강의 녹화 허용 · 수강생 무제한 무료</div>
+          <div class="hero-img-wrap">
+            <img
+              src="vidlock-hero.jpg"
+              onerror="if(!this.dataset.f1){this.dataset.f1=1;this.src='file:///C:/Users/user/.gemini/antigravity/brain/5eb039ba-dc08-4164-a044-01f340e44c04/vidlock_wadiz_thumbnail_v2_1795775686512.jpg';}else if(!this.dataset.f2){this.dataset.f2=1;this.src='file:///D:/웹 프로그램/유료 웹/VIDLOCK/WADIZ_IMAGE_1.jpg';}"
+              alt="VIDLOCK Zoom 실시간 강의 보호 및 스마트폰 촬영 차단"
+            />
+          </div>
+          <div class="floating-badge fb-bottom">🛡️ OS DWM 화면 보호 + AI 카메라 감시 작동 중</div>
+        </div>
       </div>
 
-      <div class="sms-banner">
-        🎁 신청만 남기시면 <strong>강사용·학생용 프로그램과 1주일 정품 체험 키</strong>를 문자로 바로 보내드립니다!
+      <!-- 프리미엄 핵심 지표 바 -->
+      <div class="stats-bar">
+        <div class="stat-item">
+          <div class="stat-num">1초 이내</div>
+          <div class="stat-label">녹화·캡처 및 휴대폰 촬영 즉시 블랙아웃</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">15종+</div>
+          <div class="stat-label">오캠·반디캠·OBS·알캡처 상시 감시</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">60초 퇴출</div>
+          <div class="stat-label">웹캠 렌즈 스티커 가림·자리 비움 자동 퇴장</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">0원 체험</div>
+          <div class="stat-label">1주일 무제한 무료 체험 + 수강생 평생 무료</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. 내장형 풀HD 시네마 홍보 영상 플레이어 섹션 -->
+  <section class="video-section" id="video-showcase">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-eyebrow">Live Video Presentation</span>
+        <h2 class="sec-title">🎬 한눈에 보는 비디락(VIDLOCK) 5단계 완벽 방어 영상</h2>
+        <p class="sec-sub">아래 영상이 자동 재생되며, [🔊 성우 음성 켜기] 버튼을 누르면 아나운서 음성 해설과 배경음악이 함께 재생됩니다.</p>
       </div>
 
-      <!-- 3초 인터랙티브 보안 시뮬레이터 -->
-      <div class="sim-box" id="simulator">
+      <div class="cinema-box">
+        <div class="cinema-toolbar">
+          <div class="cinema-controls">
+            <button class="btn-vid on" id="vidVoiceBtn" onclick="startPromoVideo(true)">🔊 성우 음성 + 배경음악으로 처음부터 재생</button>
+            <button class="btn-vid" onclick="startPromoVideo(false)">🎵 배경음악 전용 재생 (음성 끔)</button>
+            <a href="index.html" class="btn-luxury" style="padding:8px 18px;font-size:0.88rem">🚀 메인 화면(index.html) 이동 ➔</a>
+          </div>
+          <div class="scene-pills" id="vidPills">
+            <span class="scene-pill active" onclick="jumpPromoScene(0)">1. 문제공감</span>
+            <span class="scene-pill" onclick="jumpPromoScene(1)">2. 녹화블랙아웃</span>
+            <span class="scene-pill" onclick="jumpPromoScene(2)">3. AI시험교란</span>
+            <span class="scene-pill" onclick="jumpPromoScene(3)">4. 웹캠가림퇴출</span>
+            <span class="scene-pill" onclick="jumpPromoScene(4)">5. 무료체험신청</span>
+          </div>
+        </div>
+
+        <canvas id="promoCanvas" width="1280" height="720"></canvas>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. 실제 고화질 제품 시연 화보 3종 갤러리 -->
+  <section class="gallery-section" id="visual-gallery">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-eyebrow">Visual Security Gallery</span>
+        <h2 class="sec-title">📸 강의실과 온라인·노트북 시험장을 지키는 3대 핵심 장면</h2>
+        <p class="sec-sub">수천만 원대 기업용 DRM 없이도 기존 Zoom 링크 그대로 강력한 3중 보안이 적용됩니다.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <!-- 화보 1 -->
+        <article class="photo-card">
+          <div class="photo-thumb">
+            <span class="photo-badge">01 · 실시간 강의 &amp; 직찍 방어</span>
+            <img
+              src="vidlock-hero.jpg"
+              onerror="if(!this.dataset.f1){this.dataset.f1=1;this.src='file:///C:/Users/user/.gemini/antigravity/brain/5eb039ba-dc08-4164-a044-01f340e44c04/vidlock_wadiz_thumbnail_v2_1795775686512.jpg';}else if(!this.dataset.f2){this.dataset.f2=1;this.src='file:///D:/웹 프로그램/유료 웹/VIDLOCK/WADIZ_IMAGE_1.jpg';}"
+              alt="실시간 줌 강의 보호 및 스마트폰 촬영 차단"
+            />
+          </div>
+          <div class="photo-body">
+            <div>
+              <h3>스마트폰 카메라 촬영 즉시 감지 &amp; 포렌식 워터마크</h3>
+              <p>수강생이 모니터에 휴대폰 카메라를 드는 순간 웹캠 AI가 렌즈를 포착해 1초 만에 화면을 잠그고, 실명·번호 워터마크로 유출자를 끝까지 추적합니다.</p>
+            </div>
+            <ul class="photo-points">
+              <li>✓ 웹캠 AI 스마트폰·카메라 실시간 탐지</li>
+              <li>✓ 시청자 실명·IP·시각 동적 워터마크</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 화보 2 -->
+        <article class="photo-card">
+          <div class="photo-thumb">
+            <span class="photo-badge">02 · 오프라인 노트북 &amp; 온라인 시험</span>
+            <img
+              src="vidlock-exam.jpg"
+              onerror="if(!this.dataset.f1){this.dataset.f1=1;this.src='file:///C:/Users/user/.gemini/antigravity/brain/5eb039ba-dc08-4164-a044-01f340e44c04/wadiz_exam_ai_defense_v2_1795777316212.jpg';}else if(!this.dataset.f2){this.dataset.f2=1;this.src='file:///D:/웹 프로그램/유료 웹/VIDLOCK/WADIZ_IMAGE_2.jpg';}"
+              alt="AI 스마트안경 및 스마트폰 시험 부정행위 차단"
+            />
+          </div>
+          <div class="photo-body">
+            <div>
+              <h3>AI 스마트안경·스마트폰 시험 커닝 &amp; 비가시 AI 교란</h3>
+              <p>사람 눈에는 보이지 않고 AI 카메라만 읽는 '비가시 AI 교란 암호'를 화면에 입혀, 시험 문제를 찍어 AI에 넣어도 문제 풀이를 거부하게 만듭니다.</p>
+            </div>
+            <ul class="photo-points">
+              <li>✓ 비가시 프롬프트 인젝션 AI 풀이 교란</li>
+              <li>✓ 생성형 AI 사이트·듀얼모니터·Alt+Tab 봉쇄</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 화보 3 -->
+        <article class="photo-card">
+          <div class="photo-thumb">
+            <span class="photo-badge">03 · 호스트 녹화 ON vs 수강생 블랙아웃</span>
+            <img
+              src="vidlock-blackout.jpg"
+              onerror="if(!this.dataset.f1){this.dataset.f1=1;this.src='file:///C:/Users/user/.gemini/antigravity/brain/5eb039ba-dc08-4164-a044-01f340e44c04/wadiz_recording_blackout_v2_1795777326524.jpg';}else if(!this.dataset.f2){this.dataset.f2=1;this.src='file:///D:/웹 프로그램/유료 웹/VIDLOCK/WADIZ_IMAGE_3.jpg';}"
+              alt="강사 정상 송출 및 수강생 불법 녹화 블랙아웃"
+            />
+          </div>
+          <div class="photo-body">
+            <div>
+              <h3>강사는 내 강의 자유 녹화, 수강생 녹화는 1초 먹통</h3>
+              <p>강사(호스트)는 상단 [내 강의 녹화 허용] 스위치로 본인 수업을 정상 녹화할 수 있으며, 수강생 PC에서 오캠·알캡처가 켜지면 즉시 검은 화면으로 잠급니다.</p>
+            </div>
+            <ul class="photo-points">
+              <li>✓ 호스트 전용 [내 강의 녹화 허용] 스위치 탑재</li>
+              <li>✓ 웹캠 스티커 가림 감지 시 60초 후 자동 퇴출</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. 인터랙티브 실시간 차단 시뮬레이터 -->
+  <section class="sim-section" id="simulator">
+    <div class="container">
+      <div class="sim-box">
         <div class="sim-header">
           <div>
-            <strong style="font-size:1.08rem;color:#fff">⚡ 3초 실시간 방어 시뮬레이터</strong>
-            <span style="font-size:0.86rem;color:var(--text-sub);margin-left:8px">아래 버튼을 눌러 비디락이 유출과 커닝을 어떻게 막는지 확인해 보세요</span>
+            <strong style="font-size:1.15rem;color:var(--gold)">⚡ 직접 눌러보는 3초 실시간 방어 시뮬레이터</strong>
+            <span style="font-size:0.88rem;color:var(--text-muted);margin-left:10px">아래 상황별 버튼을 클릭해 비디락의 방어 화면을 직접 테스트해 보세요</span>
           </div>
           <div class="sim-tabs">
             <button class="sim-tab active" onclick="setSim(0)">🟢 정상 수업·시험 중</button>
             <button class="sim-tab" onclick="setSim(1)">🔴 오캠·알캡처 녹화 시도</button>
-            <button class="sim-tab" onclick="setSim(2)">📱 스마트폰 촬영 & AI 커닝</button>
+            <button class="sim-tab" onclick="setSim(2)">📱 스마트폰 촬영 &amp; AI 커닝</button>
             <button class="sim-tab" onclick="setSim(3)">🚫 웹캠 스티커 가림 감지</button>
           </div>
         </div>
@@ -329,22 +634,22 @@
               <span>VIDLOCK SHIELD ON | 무단 녹화·촬영·유출 시 법적 책임</span>
             </div>
             <div id="simVisual">
-              <div style="font-size:2.4rem;margin-bottom:10px">👨‍🏫 📊</div>
-              <h3 style="font-size:1.45rem;color:#6ee7b7;margin-bottom:8px">실시간 Zoom 강의 & 디지털 시험 보호 중</h3>
+              <div style="font-size:2.5rem;margin-bottom:10px">👨‍🏫 📊</div>
+              <h3 style="font-size:1.45rem;color:#6ee7b7;margin-bottom:8px">실시간 Zoom 강의 &amp; 디지털 시험 보호 중</h3>
               <p style="color:#cbd5e1;font-size:0.95rem">강사 본인은 [내 강의 녹화 허용: ON]으로 정상 녹화하고,<br />수강생 화면만 OS 레벨 DWM 보호 및 AI 감시가 작동합니다.</p>
             </div>
           </div>
 
           <div class="sim-info">
             <div>
-              <div style="font-size:0.8rem;font-weight:800;color:#6ee7b7;margin-bottom:6px" id="simTag">STATUS : PROTECTED LIVE</div>
-              <h4 style="font-size:1.25rem;font-weight:800;margin-bottom:12px" id="simTitle">호스트는 자유롭게 녹화, 수강생 유출만 원천 차단</h4>
-              <p style="font-size:0.93rem;color:var(--text-sub);margin-bottom:18px" id="simDesc">
+              <div style="font-size:0.82rem;font-weight:800;color:var(--gold);margin-bottom:6px" id="simTag">STATUS : PROTECTED LIVE</div>
+              <h4 style="font-size:1.28rem;font-weight:800;margin-bottom:12px" id="simTitle">호스트는 자유롭게 녹화, 수강생 유출만 원천 차단</h4>
+              <p style="font-size:0.94rem;color:var(--text-muted);margin-bottom:18px" id="simDesc">
                 수천만 원대 기업용 DRM 구축 없이, 평소 쓰시던 Zoom 회의 ID와 초대 링크 그대로 비디락 보안 뷰어 안에서 안전하게 진행됩니다.
               </p>
             </div>
-            <a href="index.html" class="btn-go" style="justify-content:center;width:100%;padding:14px">
-              지금 메인 화면(index.html)에서 전체 확인하기 ➔
+            <a href="index.html" class="btn-gold-cta" style="justify-content:center;width:100%;padding:15px;font-size:1rem">
+              🚀 지금 메인 대시보드(index.html)로 입장하기 ➔
             </a>
           </div>
         </div>
@@ -352,66 +657,37 @@
     </div>
   </section>
 
-  <!-- 4대 핵심 기술 -->
-  <section class="section" id="features">
-    <div class="container">
-      <div class="section-head">
-        <div class="section-tag">Core Security Architecture</div>
-        <h2 class="section-title">강의 유출과 시험 부정행위를 막는 4중 방어벽</h2>
-      </div>
-
-      <div class="grid-4">
-        <article class="card">
-          <div class="card-icon">🔒</div>
-          <h3>1. 녹화·캡처 1초 블랙아웃</h3>
-          <p>오캠, 반디캠, OBS, 알캡처, 픽픽, 캡처도구 등 15종 이상의 녹화·캡처 프로세스를 1초 주기로 감지해 즉시 검은 화면으로 잠급니다.</p>
-        </article>
-        <article class="card">
-          <div class="card-icon">🤖</div>
-          <h3>2. 비가시 AI 시험 커닝 교란</h3>
-          <p>사람 눈에는 보이지 않고 AI 카메라·OCR만 읽는 투명 교란 레이어를 주입해, 문제를 사진 찍어 AI에 넣어도 풀이를 거부하게 만듭니다.</p>
-        </article>
-        <article class="card">
-          <div class="card-icon">📱</div>
-          <h3>3. 스마트폰 촬영 AI 감지</h3>
-          <p>수강생이 모니터를 향해 스마트폰이나 카메라 렌즈를 드는 순간 웹캠 AI가 포착하여 1초 만에 강의·시험 화면을 블랙아웃 처리합니다.</p>
-        </article>
-        <article class="card">
-          <div class="card-icon">🚫</div>
-          <h3>4. 웹캠 가림 60초 자동 퇴출</h3>
-          <p>웹캠이 작동해야만 입장 가능하며, 스티커로 렌즈를 가리거나 자리를 비우면 1차 경고 후 60초 뒤 회의실에서 자동 퇴출합니다.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- 하단 메인 이동 배너 -->
+  <!-- 5. 하단 그랜드 액션 배너 -->
   <div class="container">
-    <div class="cta-banner">
-      <h2>지금 바로 비디락 메인 화면으로 이동해 시작하세요!</h2>
-      <p>1주일 무료 체험(0원) 신청 시 강사용·학생용 프로그램과 체험 키를 문자로 즉시 보내드립니다.</p>
-      <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
-        <a href="index.html" class="btn-hero-main">🚀 메인 대시보드 화면(index.html) 바로가기 ➔</a>
-        <a href="index.html#subscribe" class="btn-hero-sub">🎁 1주 무료 체험 키 문자 받기</a>
+    <div class="grand-cta">
+      <h2>지금 바로 비디락 메인 대시보드 화면으로 입장하세요!</h2>
+      <p>
+        1주일 무료 체험(0원)을 신청하시면 <strong>강사용·학생용 프로그램과 1주일 정품 체험 키</strong>를 문자로 즉시 보내드립니다.
+      </p>
+      <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap">
+        <a href="index.html" class="btn-gold-cta">🚀 메인 대시보드 화면(index.html) 바로가기 ➔</a>
+        <a href="index.html#subscribe" class="btn-glass-cta">🎁 1주 무료 체험 키 문자 받기 (0원)</a>
       </div>
     </div>
   </div>
 
   <footer>
     <div class="container">
-      <strong>VIDLOCK (비디락)</strong> · 와풀AI 교육연구소 (WaFull AI) &nbsp;|&nbsp; 대표 강용국 &nbsp;|&nbsp; 사업자등록번호 477-14-02961<br />
-      문의: 010-7416-0979 (kangyg0612@naver.com) &nbsp;|&nbsp; 공식 카톡 오픈방: <a href="https://open.kakao.com/o/gvmVAivi" target="_blank" style="color:#6ee7b7;text-decoration:underline">와풀AI 오픈채팅</a>
+      <strong>VIDLOCK (비디락)</strong> · 와풀AI 교육연구소 (WaFull AI) &nbsp;|&nbsp; 대표 강용국 &nbsp;|&nbsp; 사업자등록번호 477-14-02961 &nbsp;|&nbsp; 통신판매업 2026-서울서초-1854<br />
+      문의: 010-7416-0979 (kangyg0612@naver.com) &nbsp;|&nbsp; 공식 카톡 오픈방: <a href="https://open.kakao.com/o/gvmVAivi" target="_blank" style="color:var(--gold);text-decoration:underline">와풀AI 오픈채팅 바로가기</a>
     </div>
   </footer>
 
+  <!-- 시뮬레이터 & 내장 풀HD 홍보 영상 스크립트 -->
   <script>
+    // 1. 시뮬레이터 동작
     const SIM_DATA = [
       {
         locked: false,
         tag: "STATUS : PROTECTED LIVE",
         title: "호스트는 자유롭게 녹화, 수강생 유출만 원천 차단",
         desc: "수천만 원대 기업용 DRM 구축 없이, 평소 쓰시던 Zoom 회의 ID와 초대 링크 그대로 비디락 보안 뷰어 안에서 안전하게 진행됩니다.",
-        html: `<div style="font-size:2.4rem;margin-bottom:10px">👨‍🏫 📊</div>
+        html: `<div style="font-size:2.5rem;margin-bottom:10px">👨‍🏫 📊</div>
                <h3 style="font-size:1.45rem;color:#6ee7b7;margin-bottom:8px">실시간 Zoom 강의 & 디지털 시험 보호 중</h3>
                <p style="color:#cbd5e1;font-size:0.95rem">강사 본인은 [내 강의 녹화 허용: ON]으로 정상 녹화하고,<br />수강생 화면만 OS 레벨 DWM 보호 및 AI 감시가 작동합니다.</p>`
       },
@@ -445,16 +721,316 @@
     ];
 
     function setSim(idx) {
-      const tabs = document.querySelectorAll('.sim-tab');
-      tabs.forEach((t, i) => t.classList.toggle('active', i === idx));
+      document.querySelectorAll('.sim-tab').forEach((t, i) => t.classList.toggle('active', i === idx));
       const d = SIM_DATA[idx];
-      const scr = document.getElementById('simScreen');
-      scr.classList.toggle('locked', d.locked);
+      document.getElementById('simScreen').classList.toggle('locked', d.locked);
       document.getElementById('simTag').textContent = d.tag;
       document.getElementById('simTitle').textContent = d.title;
       document.getElementById('simDesc').textContent = d.desc;
       document.getElementById('simVisual').innerHTML = d.html;
     }
+
+    // 2. 내장 풀HD 시네마 홍보 영상 엔진 (자동 무음 재생 + 클릭 시 성우 내레이션 & 배경음악)
+    const pCanvas = document.getElementById('promoCanvas');
+    const pCtx = pCanvas.getContext('2d');
+    const pillEls = document.querySelectorAll('.scene-pill');
+
+    // 이미지 프리로드 (캔버스 배경 및 카드 렌더링용)
+    const imgHero = new Image();
+    imgHero.src = 'vidlock-hero.jpg';
+    imgHero.onerror = () => { imgHero.src = 'file:///C:/Users/user/.gemini/antigravity/brain/5eb039ba-dc08-4164-a044-01f340e44c04/vidlock_wadiz_thumbnail_v2_1795775686512.jpg'; };
+
+    const imgExam = new Image();
+    imgExam.src = 'vidlock-exam.jpg';
+    imgExam.onerror = () => { imgExam.src = 'file:///C:/Users/user/.gemini/antigravity/brain/5eb039ba-dc08-4164-a044-01f340e44c04/wadiz_exam_ai_defense_v2_1795777316212.jpg'; };
+
+    const imgBlackout = new Image();
+    imgBlackout.src = 'vidlock-blackout.jpg';
+    imgBlackout.onerror = () => { imgBlackout.src = 'file:///C:/Users/user/.gemini/antigravity/brain/5eb039ba-dc08-4164-a044-01f340e44c04/wadiz_recording_blackout_v2_1795777326524.jpg'; };
+
+    const PROMO_SCENES = [
+      {
+        minDuration: 7000,
+        badge: "SCENE 01 · 왜 비디락(VIDLOCK)이 필요한가요?",
+        title: "밤새 만든 내 줌(Zoom) 강의와 시험지, 안전합니까?",
+        sub: "화면 녹화 한 번이면 유료 강의가 유출되고, 스마트폰 한 대면 AI 시험 부정행위가 벌어집니다",
+        sub1: "밤새 만든 소중한 줌 강의와 자체 시험지,",
+        sub2: "수강생의 몰래 녹화와 AI 시험 부정행위로부터 지금 안전하십니까?",
+        clauses: ["밤새 만든 소중한 줌 강의와 시험지.", "수강생의 몰래 녹화와, AI 시험 부정행위로부터 안전하십니까?"],
+        img: imgHero
+      },
+      {
+        minDuration: 7500,
+        badge: "SCENE 02 · 화면 녹화·캡처 1초 블랙아웃 방어",
+        title: "오캠·OBS·알캡처 켜는 순간, 1초 만에 화면 블랙아웃!",
+        sub: "강사 본인의 수업 녹화는 정상 허용하고, 수강생의 무단 녹화·캡처만 즉시 검은 화면으로 잠급니다",
+        sub1: "비디락은 오캠, 알캡처 등 녹화 프로그램이 켜지는 순간,",
+        sub2: "1초 만에 수강생 화면을 까맣게 잠가 유출을 원천 차단합니다.",
+        clauses: ["비디락은 오캠, 알캡처 등 녹화 프로그램이 켜지는 순간,", "1초 만에 수강생 화면을 까맣게 잠가, 유출을 원천 차단합니다."],
+        img: imgBlackout
+      },
+      {
+        minDuration: 8000,
+        badge: "SCENE 03 · 오프라인 노트북 & 온라인 시험 AI 부정행위 차단",
+        title: "스마트폰 촬영 즉시 잠금 + 눈에 안 보이는 'AI 교란 암호'",
+        sub: "폰 카메라를 드는 순간 화면이 꺼지고, 사진을 찍어 AI에 넣어도 문제를 읽지 못해 커닝이 불가능합니다",
+        sub1: "스마트폰 카메라를 드는 즉시 시험지 화면이 꺼지고,",
+        sub2: "비가시 AI 교란 기술로 사진을 찍어도 AI가 문제를 풀지 못합니다.",
+        clauses: ["스마트폰 카메라를 드는 즉시 시험지 화면이 꺼지고,", "눈에 안 보이는 AI 교란 기술로, 사진을 찍어도 AI가 문제를 풀지 못합니다."],
+        img: imgExam
+      },
+      {
+        minDuration: 7500,
+        badge: "SCENE 04 · 웹캠 스티커 가림 자동 퇴출 & 유출자 실명 추적",
+        title: "웹캠 렌즈 가림 시 60초 후 자동 퇴출 + 포렌식 워터마크",
+        sub: "웹캠이 켜져야만 입장 가능하며, 스티커로 렌즈를 가리면 1차 경고 후 60초 뒤 자동 퇴출됩니다",
+        sub1: "웹캠 렌즈를 스티커로 가리면 경고 후 60초 뒤 자동 퇴출되며,",
+        sub2: "실명 워터마크로 외부 유출자를 끝까지 추적합니다.",
+        clauses: ["웹캠 렌즈를 스티커로 가리면, 경고 후 60초 뒤 자동 퇴출되며,", "실명 워터마크로 외부 유출자를 끝까지 추적합니다."],
+        img: imgHero
+      },
+      {
+        minDuration: 7500,
+        badge: "SCENE 05 · 기존 Zoom 그대로! 1주일 0원 무료 체험 오픈",
+        title: "기존 줌 링크 그대로! 수강생은 인원 제한 없이 무료!",
+        sub: "지금 신청만 남기시면 강사용·학생용 파일과 1주일 정품 체험 키를 문자로 즉시 보내드립니다",
+        sub1: "기존 줌 링크 그대로 지키는 실시간 보안, 비디락!",
+        sub2: "지금 메인 화면(index.html)에서 1주일 무료 체험 키를 문자로 바로 받아보세요!",
+        clauses: ["기존 줌 링크 그대로 지키는 실시간 보안, 비디락!", "지금 공식 사이트에서, 1주일 무료 체험 키를 문자로 바로 받아보세요."],
+        img: imgBlackout
+      }
+    ];
+
+    let pSceneIdx = 0;
+    let pStartTime = performance.now();
+    let pVoiceEnabled = false;
+    let pSpeechDone = true;
+    let pSpeechEndTime = 0;
+    let pClauseTimer = null;
+    let pAudioCtx = null;
+
+    function playChime() {
+      if (!pVoiceEnabled) return;
+      try {
+        if (!pAudioCtx) pAudioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        if (pAudioCtx.state === 'suspended') pAudioCtx.resume();
+        const now = pAudioCtx.currentTime;
+        [261.63, 329.63, 392.00].forEach((f, i) => {
+          const osc = pAudioCtx.createOscillator();
+          const g = pAudioCtx.createGain();
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(f, now + i * 0.08);
+          g.gain.setValueAtTime(0.0001, now + i * 0.08);
+          g.gain.exponentialRampToValueAtTime(0.04, now + i * 0.08 + 0.03);
+          g.gain.exponentialRampToValueAtTime(0.0001, now + i * 0.08 + 1.1);
+          osc.connect(g); g.connect(pAudioCtx.destination);
+          osc.start(now + i * 0.08); osc.stop(now + i * 0.08 + 1.15);
+        });
+      } catch (_) {}
+    }
+
+    function speakPromoScene(idx) {
+      if (!pVoiceEnabled || !('speechSynthesis' in window)) {
+        pSpeechDone = true;
+        pSpeechEndTime = performance.now();
+        return;
+      }
+      window.speechSynthesis.cancel();
+      if (pClauseTimer) clearTimeout(pClauseTimer);
+      pSpeechDone = false;
+
+      const allVoices = window.speechSynthesis.getVoices().filter(v => v.lang.toLowerCase().includes('ko'));
+      allVoices.sort((a, b) => {
+        const sc = (v) => (v.name.includes('Natural') ? 100 : 0) + (v.name.includes('Google') ? 50 : 0) - (v.name.includes('Heami') ? 40 : 0);
+        return sc(b) - sc(a);
+      });
+      const bestVoice = allVoices[0] || null;
+      const clauses = PROMO_SCENES[idx].clauses;
+      let c = 0;
+
+      function nextClause() {
+        if (pSceneIdx !== idx) return;
+        if (c >= clauses.length) {
+          pSpeechDone = true;
+          pSpeechEndTime = performance.now();
+          return;
+        }
+        const u = new SpeechSynthesisUtterance(clauses[c++]);
+        window.__promoUtterance = u;
+        u.lang = 'ko-KR';
+        if (bestVoice) u.voice = bestVoice;
+        u.rate = (bestVoice && bestVoice.name.includes('Heami')) ? 0.92 : 0.96;
+        u.pitch = 0.98;
+        let done = false;
+        const finish = () => {
+          if (done) return;
+          done = true;
+          if (c < clauses.length) pClauseTimer = setTimeout(nextClause, 260);
+          else { pSpeechDone = true; pSpeechEndTime = performance.now(); }
+        };
+        u.onend = finish; u.onerror = finish;
+        pClauseTimer = setTimeout(finish, 6500);
+        window.speechSynthesis.speak(u);
+      }
+      pClauseTimer = setTimeout(nextClause, 120);
+    }
+
+    function setPromoScene(idx) {
+      pSceneIdx = idx % PROMO_SCENES.length;
+      pStartTime = performance.now();
+      pillEls.forEach((el, i) => el.classList.toggle('active', i === pSceneIdx));
+      playChime();
+      speakPromoScene(pSceneIdx);
+    }
+
+    function startPromoVideo(withVoice) {
+      pVoiceEnabled = withVoice;
+      setPromoScene(0);
+    }
+
+    function jumpPromoScene(idx) {
+      setPromoScene(idx);
+    }
+
+    function drawRound(x, y, w, h, r, fill, stroke, sw = 2) {
+      pCtx.beginPath();
+      pCtx.moveTo(x + r, y);
+      pCtx.arcTo(x + w, y, x + w, y + h, r);
+      pCtx.arcTo(x + w, y + h, x, y + h, r);
+      pCtx.arcTo(x, y + h, x, y, r);
+      pCtx.arcTo(x, y, x + w, y, r);
+      pCtx.closePath();
+      if (fill) { pCtx.fillStyle = fill; pCtx.fill(); }
+      if (stroke) { pCtx.strokeStyle = stroke; pCtx.lineWidth = sw; pCtx.stroke(); }
+    }
+
+    function renderPromo(now) {
+      const s = PROMO_SCENES[pSceneIdx];
+      const elapsed = now - pStartTime;
+      const prog = Math.min(1, elapsed / s.minDuration);
+
+      if (elapsed >= s.minDuration && pSpeechDone && (now - pSpeechEndTime >= 1300)) {
+        setPromoScene((pSceneIdx + 1) % PROMO_SCENES.length);
+      }
+
+      // Background
+      const g = pCtx.createLinearGradient(0, 0, 1280, 720);
+      g.addColorStop(0, '#040811');
+      g.addColorStop(0.5, '#0a1829');
+      g.addColorStop(1, '#062623');
+      pCtx.fillStyle = g;
+      pCtx.fillRect(0, 0, 1280, 720);
+
+      // Header
+      drawRound(48, 24, 1184, 52, 14, 'rgba(10, 24, 40, 0.9)', 'rgba(243, 207, 122, 0.4)', 1.5);
+      pCtx.fillStyle = '#f3cf7a';
+      pCtx.font = 'bold 21px "Malgun Gothic", sans-serif';
+      pCtx.fillText('👑 VIDLOCK ENTERPRISE SHIELD v1.6  —  줌 강의 유출 & AI 시험 부정행위 실시간 차단', 76, 57);
+      pCtx.fillStyle = '#6ee7b7';
+      pCtx.font = 'bold 18px "Malgun Gothic", sans-serif';
+      pCtx.fillText(`0${pSceneIdx + 1} / 05`, 1140, 57);
+
+      // Badge & Title
+      drawRound(48, 94, 540, 38, 19, 'rgba(243, 207, 122, 0.15)', '#f3cf7a', 1.5);
+      pCtx.fillStyle = '#f3cf7a';
+      pCtx.font = 'bold 18px "Malgun Gothic", sans-serif';
+      pCtx.fillText(s.badge, 72, 119);
+
+      pCtx.fillStyle = '#ffffff';
+      pCtx.font = 'bold 40px "Malgun Gothic", sans-serif';
+      pCtx.fillText(s.title, 48, 178);
+
+      pCtx.fillStyle = '#94a3b8';
+      pCtx.font = '21px "Malgun Gothic", sans-serif';
+      pCtx.fillText(s.sub, 48, 214);
+
+      // Center Split: Left High-Res Photo + Right Animated Telemetry Card
+      drawRound(48, 236, 590, 312, 18, '#081320', '#f3cf7a', 2.5);
+      if (s.img && s.img.complete && s.img.naturalWidth > 0) {
+        pCtx.save();
+        pCtx.beginPath();
+        pCtx.roundRect(54, 242, 578, 300, 14);
+        pCtx.clip();
+        pCtx.drawImage(s.img, 54, 242, 578, 300);
+        pCtx.restore();
+      }
+
+      // Right Info Stage
+      drawRound(662, 236, 570, 312, 18, 'rgba(11, 25, 42, 0.95)', '#10b981', 2.5);
+      if (pSceneIdx === 0) {
+        pCtx.fillStyle = '#fbbf24';
+        pCtx.font = 'bold 26px "Malgun Gothic", sans-serif';
+        pCtx.fillText('⚠️ 교육 현장의 2대 치명적 위협', 696, 292);
+        pCtx.fillStyle = '#ffffff';
+        pCtx.font = 'bold 23px "Malgun Gothic", sans-serif';
+        pCtx.fillText('1. 오캠·알캡처로 유료 강의 및 자체 교재 불법 녹화', 696, 355);
+        pCtx.fillText('2. 스마트폰·AI 안경 촬영을 통한 온라인 시험 커닝', 696, 405);
+        pCtx.fillStyle = '#6ee7b7';
+        pCtx.fillText('👉 수천만 원대 DRM 없이 기존 Zoom 그대로 방어!', 696, 475);
+      } else if (pSceneIdx === 1) {
+        const locked = elapsed > 1200;
+        drawRound(692, 270, 510, 245, 14, locked ? '#020306' : '#122b40', '#ff3b5c', 2.5);
+        pCtx.fillStyle = locked ? '#ff3b5c' : '#fbbf24';
+        pCtx.font = 'bold 31px "Malgun Gothic", sans-serif';
+        pCtx.fillText(locked ? '🔒 1초 만에 수강생 화면 블랙아웃!' : '👀 녹화 프로세스(oCam) 감지 중...', 725, 375);
+        pCtx.fillStyle = '#e2e8f0';
+        pCtx.font = '21px "Malgun Gothic", sans-serif';
+        pCtx.fillText('✓ 강사 본인은 [내 강의 녹화 허용] 스위치로 정상 녹화', 725, 445);
+      } else if (pSceneIdx === 2) {
+        pCtx.fillStyle = '#6ee7b7';
+        pCtx.font = 'bold 26px "Malgun Gothic", sans-serif';
+        pCtx.fillText('🤖 오프라인 노트북 & 온라인 시험 AI 커닝 봉쇄', 696, 292);
+        pCtx.fillStyle = '#ffffff';
+        pCtx.font = '22px "Malgun Gothic", sans-serif';
+        pCtx.fillText('• 비가시 AI 교란 암호 → 사진 찍어 AI에 넣어도 풀이 거부', 696, 355);
+        pCtx.fillText('• 휴대폰 카메라 드는 순간 웹캠 AI가 포착해 화면 잠금', 696, 405);
+        pCtx.fillText('• 시험 중 생성형 AI 사이트·듀얼모니터·Alt+Tab 원천 차단', 696, 455);
+      } else if (pSceneIdx === 3) {
+        const leftSec = Math.max(0, 60 - Math.floor(prog * 45));
+        pCtx.fillStyle = '#ff8096';
+        pCtx.font = 'bold 26px "Malgun Gothic", sans-serif';
+        pCtx.fillText('🚫 웹캠 렌즈 스티커 가림 감지 & 포렌식 추적', 696, 292);
+        pCtx.fillStyle = '#fbbf24';
+        pCtx.font = 'bold 32px "Malgun Gothic", sans-serif';
+        pCtx.fillText(`⏱️ 미복구 시 자동 퇴출 카운트다운 : ${leftSec}초`, 696, 375);
+        pCtx.fillStyle = '#e2e8f0';
+        pCtx.font = '21px "Malgun Gothic", sans-serif';
+        pCtx.fillText('• 화면 전체 수강생 실명·연락처·시각 워터마크 상시 각인', 696, 450);
+      } else {
+        pCtx.fillStyle = '#f3cf7a';
+        pCtx.font = 'bold 28px "Malgun Gothic", sans-serif';
+        pCtx.fillText('🎁 지금 1주일 무료 체험(0원)으로 검증하세요!', 696, 295);
+        pCtx.fillStyle = '#ffffff';
+        pCtx.font = '22px "Malgun Gothic", sans-serif';
+        pCtx.fillText('• 신청 즉시 강사용·학생용 프로그램 + 1주 체험키 문자 발송', 696, 360);
+        pCtx.fillText('• 호스트만 구독하면 수강생(참가자)은 인원 무제한 무료', 696, 410);
+        pCtx.fillStyle = '#6ee7b7';
+        pCtx.font = 'bold 25px "Malgun Gothic", sans-serif';
+        pCtx.fillText('👉 https://vidlock.3solve.kr', 696, 475);
+      }
+
+      // Broadcast Large Bottom Subtitle Box
+      drawRound(48, 566, 1184, 112, 16, 'rgba(3, 7, 14, 0.95)', '#f3cf7a', 2);
+      pCtx.fillStyle = '#fef08a';
+      pCtx.font = 'bold 26px "Malgun Gothic", sans-serif';
+      pCtx.textAlign = 'center';
+      pCtx.fillText(s.sub1, 640, 612);
+      pCtx.fillStyle = '#ffffff';
+      pCtx.font = 'bold 27px "Malgun Gothic", sans-serif';
+      pCtx.fillText(s.sub2, 640, 654);
+      pCtx.textAlign = 'left';
+
+      // Progress Bar
+      const totalProg = (pSceneIdx + prog) / PROMO_SCENES.length;
+      pCtx.fillStyle = 'rgba(255,255,255,0.12)';
+      pCtx.fillRect(48, 694, 1184, 10);
+      pCtx.fillStyle = '#f3cf7a';
+      pCtx.fillRect(48, 694, 1184 * totalProg, 10);
+
+      requestAnimationFrame(renderPromo);
+    }
+
+    requestAnimationFrame(renderPromo);
   </script>
 </body>
 </html>
