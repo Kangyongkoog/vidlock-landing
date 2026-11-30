@@ -744,6 +744,21 @@
             </ul>
             <a class="btn btn-ink" href="#subscribe" onclick="selectPlanFromCard('team')">5인·기관 도입 신청</a>
           </article>
+
+          <article class="price-card reveal" style="border:2px solid #0d9f8c;background:linear-gradient(160deg,#081c2b 0%,#0b2b2a 100%);color:#fff">
+            <span class="price-badge" style="background:#0d9f8c;color:#fff">B2G / B2E · 대학·관공서 전용</span>
+            <h3 id="govTitle" style="color:#fff">🏛️ 대학·관공서·공공기관</h3>
+            <p class="price-tag" id="govPrice" style="color:#9fe8dc">월 290,000원~ <span style="color:rgba(255,255,255,0.65)">(연 290만원~ · 맞춤 견적)</span></p>
+            <p class="price-annual-note" id="govNote" style="color:#fde68a">📜 전자세금계산서 · 공식 견적서 · 수의계약 서류 완비</p>
+            <p class="price-sub" style="color:rgba(255,255,255,0.78)">사이버대학·국공립대·지자체·공공기관·대기업 연수원 전용 (호스트 20인 기본 / 규모별 협의)</p>
+            <ul class="perk-list" style="color:rgba(255,255,255,0.88)">
+              <li>교수·담당자 호스트 20인+ (수강생·응시생 무제한 무료)</li>
+              <li><strong>강의실 15m BLE 레이더</strong> + <strong>온라인 시험 AI 커닝 교란</strong> 전 기능</li>
+              <li>기관명·로고 맞춤 포렌식 워터마크 &amp; 보안 서약서 연동</li>
+              <li>공식 견적서·전자세금계산서 발행 · 전담 도입 기술지원</li>
+            </ul>
+            <a class="btn btn-primary" href="#subscribe" onclick="selectPlanFromCard('gov')" style="background:#0d9f8c;color:#fff">🏛️ 기관·관공서 견적/도입 문의</a>
+          </article>
         </div>
       </div>
     </section>
@@ -784,6 +799,7 @@
                 <option value="duo-year">[선착순30명] 2인 연 구독 (연 350,000원 · 2개월 무료)</option>
                 <option value="team-month">[선착순30명] 5인 학원·기관 월 구독 (월 79,000원 · 시험모드 포함)</option>
                 <option value="team-year">[선착순30명] 5인 학원·기관 연 구독 (연 790,000원 · 2개월 무료)</option>
+                <option value="gov-custom">🏛️ 대학·관공서·공공기관 전용 (월 290,000원~ · 세금계산서/견적서/수의계약)</option>
               </select>
             </div>
             <div class="field">
@@ -854,6 +870,7 @@
       if (tier === "solo") sel.value = currentBilling === "year" ? "solo-year" : "solo-month";
       else if (tier === "duo") sel.value = currentBilling === "year" ? "duo-year" : "duo-month";
       else if (tier === "team") sel.value = currentBilling === "year" ? "team-year" : "team-month";
+      else if (tier === "gov") sel.value = "gov-custom";
     }
 
     const els = document.querySelectorAll(".reveal");
