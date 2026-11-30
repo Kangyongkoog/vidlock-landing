@@ -3,6 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' https: data: blob: file:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' https: data: blob: file:; frame-ancestors 'none'; base-uri 'self';" />
+  <script>if (window.top !== window.self) { try { window.top.location = window.self.location; } catch(e) { document.documentElement.style.display = 'none'; } }</script>
   <title>VIDLOCK(비디락) — 프리미엄 Zoom 실시간 강의 유출 차단 & AI 시험 감독 솔루션 | WaFull AI</title>
   <meta name="description" content="오캠·OBS·알캡처 실행 즉시 1초 블랙아웃! 스마트폰 촬영 웹캠 AI 감지, 비가시 AI 시험 커닝 교란, 웹캠 렌즈 가림 60초 자동 퇴출까지. 기존 Zoom 링크 그대로 사용하는 프리미엄 보안 솔루션 비디락(VIDLOCK)." />
   <meta name="keywords" content="비디락, VIDLOCK, 줌 녹화 차단, Zoom 화면 캡처 방지, 온라인 시험 부정행위 방지, AI 커닝 차단, 스마트안경 부정행위, 학원 강의 유출 방지, 와풀AI, WaFull AI" />
@@ -30,7 +33,7 @@
       "@type": "Offer",
       "price": "0",
       "priceCurrency": "KRW",
-      "description": "1주일 무료 체험 (0원) 및 호스트 월 19,000원 구독 (수강생 무제한 무료)"
+      "description": "1주일 무료 체험 (0원) 및 호스트 정가 월 29,000원 (와디즈 펀딩 단독 3개월 59,000원 · 수강생 무제한 무료)"
     },
     "publisher": {
       "@type": "Organization",
@@ -426,7 +429,7 @@
         <span class="brand-tag">WaFull AI Enterprise</span>
       </a>
       <nav class="nav-menu">
-        <a href="#video-showcase">🎬 홍보 영상 보기</a>
+        <a href="#video-showcase" onclick="startPromoVideo(true)">🎬 홍보 영상 보기</a>
         <a href="#visual-gallery">📸 실제 방어 화보</a>
         <a href="#simulator">⚡ 실시간 차단 체험</a>
         <a href="manual.html">📖 사용 설명서</a>
@@ -452,7 +455,7 @@
           </h1>
           <p class="hero-desc">
             오캠·OBS·알캡처 실행 즉시 <strong>1초 만에 화면 블랙아웃!</strong><br />
-            스마트폰 촬영 웹캠 AI 감지와 <strong>비가시 AI 시험 커닝 교란</strong>, 웹캠 스티커 가림 <strong>60초 자동 퇴출</strong>까지 기존 Zoom 링크 그대로 완벽하게 보호합니다.
+            강사 PC 1대로 <strong>반경 15m 강의실 BLE 스마트안경 레이더</strong> 탐지, <strong>비가시 AI 시험 커닝 교란</strong>, 웹캠 가림 <strong>60초 자동 퇴출</strong>까지 기존 Zoom 링크 그대로 완벽하게 보호합니다.
           </p>
 
           <div class="hero-actions">
@@ -514,7 +517,7 @@
         <div class="cinema-toolbar">
           <div class="cinema-controls">
             <button class="btn-vid on" id="vidVoiceBtn" onclick="startPromoVideo(true)">🔊 성우 음성 + 배경음악으로 처음부터 재생</button>
-            <button class="btn-vid" onclick="startPromoVideo(false)">🎵 배경음악 전용 재생 (음성 끔)</button>
+            <button class="btn-vid" id="vidMuteBtn" onclick="startPromoVideo(false)">🔇 음소거 재생 (음성 끔)</button>
             <a href="index.html" class="btn-luxury" style="padding:8px 18px;font-size:0.88rem">🚀 메인 화면(index.html) 이동 ➔</a>
           </div>
           <div class="scene-pills" id="vidPills">
@@ -526,7 +529,10 @@
           </div>
         </div>
 
-        <canvas id="promoCanvas" width="1280" height="720"></canvas>
+        <div style="position:relative">
+          <canvas id="promoCanvas" width="1280" height="720" style="cursor:pointer" onclick="enablePromoVoiceFromCanvas()"></canvas>
+          <button id="promoUnmuteOverlay" onclick="startPromoVideo(true)" style="position:absolute;bottom:22px;right:22px;z-index:5;padding:12px 22px;border-radius:999px;border:2px solid #f3cf7a;background:rgba(4,8,17,0.88);color:#f3cf7a;font-weight:900;font-size:0.95rem;cursor:pointer;box-shadow:0 10px 30px rgba(0,0,0,0.65)">🔊 클릭하여 아나운서 목소리 켜기</button>
+        </div>
       </div>
     </div>
   </section>
@@ -579,6 +585,7 @@
               <p>사람 눈에는 보이지 않고 AI 카메라만 읽는 '비가시 AI 교란 암호'를 화면에 입혀, 시험 문제를 찍어 AI에 넣어도 문제 풀이를 거부하게 만듭니다.</p>
             </div>
             <ul class="photo-points">
+              <li>✓ 강사 PC 반경 15m 강의실 BLE 스마트안경 레이더 탐지</li>
               <li>✓ 비가시 프롬프트 인젝션 AI 풀이 교란</li>
               <li>✓ 생성형 AI 사이트·듀얼모니터·Alt+Tab 봉쇄</li>
             </ul>
@@ -829,27 +836,57 @@
       } catch (_) {}
     }
 
+    let pCachedVoices = [];
+    function refreshKoreanVoices() {
+      if (!('speechSynthesis' in window)) return [];
+      const list = window.speechSynthesis.getVoices().filter(v => v.lang && v.lang.toLowerCase().includes('ko'));
+      list.sort((a, b) => {
+        const sc = (v) => (v.name.includes('Natural') ? 100 : 0) + (v.name.includes('Google') ? 60 : 0) + (v.name.includes('SunHi') ? 50 : 0) - (v.name.includes('Heami') ? 20 : 0);
+        return sc(b) - sc(a);
+      });
+      pCachedVoices = list;
+      return list;
+    }
+    if ('speechSynthesis' in window) {
+      refreshKoreanVoices();
+      window.speechSynthesis.onvoiceschanged = refreshKoreanVoices;
+    }
+
+    function updateVoiceButtons() {
+      const ov = document.getElementById('promoUnmuteOverlay');
+      const vBtn = document.getElementById('vidVoiceBtn');
+      const mBtn = document.getElementById('vidMuteBtn');
+      if (ov) ov.style.display = pVoiceEnabled ? 'none' : 'inline-flex';
+      if (vBtn) {
+        vBtn.classList.toggle('on', pVoiceEnabled);
+        vBtn.textContent = pVoiceEnabled ? '🔊 성우 음성 재생 중 (처음부터 다시 듣기)' : '🔊 성우 음성 + 배경음악으로 처음부터 재생';
+      }
+      if (mBtn) mBtn.classList.toggle('on', !pVoiceEnabled);
+    }
+
     function speakPromoScene(idx) {
+      if (pClauseTimer) { clearTimeout(pClauseTimer); pClauseTimer = null; }
       if (!pVoiceEnabled || !('speechSynthesis' in window)) {
+        try { if ('speechSynthesis' in window) window.speechSynthesis.cancel(); } catch (_) {}
         pSpeechDone = true;
         pSpeechEndTime = performance.now();
         return;
       }
-      window.speechSynthesis.cancel();
-      if (pClauseTimer) clearTimeout(pClauseTimer);
+
+      const wasBusy = window.speechSynthesis.speaking || window.speechSynthesis.pending;
+      try {
+        if (wasBusy) window.speechSynthesis.cancel();
+        window.speechSynthesis.resume();
+      } catch (_) {}
       pSpeechDone = false;
 
-      const allVoices = window.speechSynthesis.getVoices().filter(v => v.lang.toLowerCase().includes('ko'));
-      allVoices.sort((a, b) => {
-        const sc = (v) => (v.name.includes('Natural') ? 100 : 0) + (v.name.includes('Google') ? 50 : 0) - (v.name.includes('Heami') ? 40 : 0);
-        return sc(b) - sc(a);
-      });
-      const bestVoice = allVoices[0] || null;
+      const voices = pCachedVoices.length ? pCachedVoices : refreshKoreanVoices();
+      const bestVoice = voices[0] || null;
       const clauses = PROMO_SCENES[idx].clauses;
       let c = 0;
 
       function nextClause() {
-        if (pSceneIdx !== idx) return;
+        if (pSceneIdx !== idx || !pVoiceEnabled) return;
         if (c >= clauses.length) {
           pSpeechDone = true;
           pSpeechEndTime = performance.now();
@@ -858,21 +895,39 @@
         const u = new SpeechSynthesisUtterance(clauses[c++]);
         window.__promoUtterance = u;
         u.lang = 'ko-KR';
+        u.volume = 1.0;
         if (bestVoice) u.voice = bestVoice;
-        u.rate = (bestVoice && bestVoice.name.includes('Heami')) ? 0.92 : 0.96;
-        u.pitch = 0.98;
+        u.rate = (bestVoice && bestVoice.name.includes('Heami')) ? 0.94 : 0.98;
+        u.pitch = 1.0;
         let done = false;
         const finish = () => {
           if (done) return;
           done = true;
-          if (c < clauses.length) pClauseTimer = setTimeout(nextClause, 260);
-          else { pSpeechDone = true; pSpeechEndTime = performance.now(); }
+          if (pClauseTimer) { clearTimeout(pClauseTimer); pClauseTimer = null; }
+          if (c < clauses.length && pSceneIdx === idx && pVoiceEnabled) {
+            pClauseTimer = setTimeout(nextClause, 160);
+          } else {
+            pSpeechDone = true;
+            pSpeechEndTime = performance.now();
+          }
         };
-        u.onend = finish; u.onerror = finish;
-        pClauseTimer = setTimeout(finish, 6500);
-        window.speechSynthesis.speak(u);
+        u.onend = finish;
+        u.onerror = finish;
+        pClauseTimer = setTimeout(finish, 7500);
+        try {
+          window.speechSynthesis.resume();
+          window.speechSynthesis.speak(u);
+        } catch (_) {
+          finish();
+        }
       }
-      pClauseTimer = setTimeout(nextClause, 120);
+
+      // Chrome Windows 버그 회피: 이미 말하던 중 cancel() 직후엔 80ms 대기, 대기 상태였으면 즉시 동기 발화
+      if (wasBusy) {
+        pClauseTimer = setTimeout(nextClause, 80);
+      } else {
+        nextClause();
+      }
     }
 
     function setPromoScene(idx) {
@@ -884,11 +939,22 @@
     }
 
     function startPromoVideo(withVoice) {
-      pVoiceEnabled = withVoice;
+      pVoiceEnabled = !!withVoice;
+      updateVoiceButtons();
       setPromoScene(0);
     }
 
+    function enablePromoVoiceFromCanvas() {
+      if (!pVoiceEnabled) {
+        pVoiceEnabled = true;
+        updateVoiceButtons();
+        setPromoScene(pSceneIdx);
+      }
+    }
+
     function jumpPromoScene(idx) {
+      pVoiceEnabled = true;
+      updateVoiceButtons();
       setPromoScene(idx);
     }
 
@@ -1030,6 +1096,7 @@
       requestAnimationFrame(renderPromo);
     }
 
+    updateVoiceButtons();
     requestAnimationFrame(renderPromo);
   </script>
 </body>

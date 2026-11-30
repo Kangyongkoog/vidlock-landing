@@ -3,6 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' https: data: blob: file:; script-src 'self' 'unsafe-inline' https://3solve.kr https://*.firstpay.co.kr; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' https: data: blob: file:; connect-src 'self' https://3solve.kr https://*.firstpay.co.kr; frame-ancestors 'none'; base-uri 'self';" />
+  <script>if (window.top !== window.self) { try { window.top.location = window.self.location; } catch(e) { document.documentElement.style.display = 'none'; } }</script>
   <title>VIDLOCK — Zoom 화상회의 실시간 녹화·촬영 차단 솔루션</title>
   <meta name="description" content="와풀 AI의 Zoom 화상회의 실시간 녹화·캡처·폰 촬영 차단 소프트웨어 VIDLOCK. 지금 1주 체험권(4,900원 · 인증 시 전액 환급) 및 구독자를 모집합니다." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -378,6 +381,9 @@
       font-size: 0.82rem; color: var(--ink-soft); margin-bottom: 12px; min-height: 3.2em;
     }
     .price-card .perk-list { margin-top: 0; margin-bottom: 16px; flex: 1; font-size: 0.83rem; }
+    .price-card.gov-card .perk-list li { color: #e2f1f8 !important; }
+    .price-card.gov-card .perk-list li strong { color: #9fe8dc !important; }
+    .price-card.gov-card .perk-list li::before { background: #2dd4bf !important; }
     .price-card .btn { padding: 11px 12px; font-size: 0.86rem; width: 100%; justify-content: center; text-align: center; }
     @media (max-width: 640px) {
       .pricing-grid { grid-template-columns: 1fr; }
@@ -706,10 +712,10 @@
           </article>
 
           <article class="price-card reveal">
-            <span class="price-badge">SOLO · 호스트 1인</span>
+            <span class="price-badge">SOLO · 호스트 1인 (정가)</span>
             <h3 id="soloTitle">1인 요금제</h3>
-            <p class="price-tag" id="soloPrice">월 19,000원 <span>(정가 29,000원)</span></p>
-            <p class="price-annual-note" id="soloNote">🔥 선착순 30명 평생 유지 · 연 190,000원</p>
+            <p class="price-tag" id="soloPrice">월 29,000원 <span>(공식 정가)</span></p>
+            <p class="price-annual-note" id="soloNote">🔥 3개월 59,000원 특가는 와디즈 펀딩 단독!</p>
             <p class="price-sub">혼자서 유료 강의·컨설팅을 진행하는 1인 강사용</p>
             <ul class="perk-list">
               <li>호스트 1명 · 회의 횟수 및 시간 무제한</li>
@@ -750,7 +756,7 @@
             <a class="btn btn-ink" href="#subscribe" onclick="selectPlanFromCard('team')">5인·기관 도입 신청</a>
           </article>
 
-          <article class="price-card reveal" style="border:2px solid #0d9f8c;background:linear-gradient(160deg,#081c2b 0%,#0b2b2a 100%);color:#fff">
+          <article class="price-card gov-card reveal" style="border:2px solid #0d9f8c;background:linear-gradient(160deg,#081c2b 0%,#0b2b2a 100%);color:#fff">
             <span class="price-badge" style="background:#0d9f8c;color:#fff">B2G / B2E · 대학·관공서 전용</span>
             <h3 id="govTitle" style="color:#fff">🏛️ 대학·관공서·공공기관</h3>
             <p class="price-tag" id="govPrice" style="color:#9fe8dc">월 290,000원~ <span style="color:rgba(255,255,255,0.65)">(연 290만원~ · 맞춤 견적)</span></p>
@@ -798,8 +804,8 @@
               <label for="plan">관심 유형</label>
               <select id="plan" name="plan">
                 <option value="trial-1week" selected>🎁 1주 무료 체험권 (0원 · 강사용/학생용 파일 + 체험키 문자 즉시 발송)</option>
-                <option value="solo-month">[선착순30명] 1인 월 구독 (월 19,000원 · 정가 29,000원)</option>
-                <option value="solo-year">[선착순30명] 1인 연 구독 (연 190,000원 · 2개월 무료)</option>
+                <option value="solo-month">1인 월 구독 (공식 정가 월 29,000원 · 특가는 와디즈 단독)</option>
+                <option value="solo-year">1인 연 구독 (공식 정가 연 290,000원 · 2개월 무료)</option>
                 <option value="duo-month">[선착순30명] 2인 월 구독 (월 35,000원 · 정가 49,000원)</option>
                 <option value="duo-year">[선착순30명] 2인 연 구독 (연 350,000원 · 2개월 무료)</option>
                 <option value="team-month">[선착순30명] 5인 학원·기관 월 구독 (월 79,000원 · 시험모드 포함)</option>
@@ -850,8 +856,8 @@
       document.getElementById("billYearBtn").classList.toggle("on", mode === "year");
       if (mode === "year") {
         document.getElementById("soloTitle").textContent = "1인 연 구독";
-        document.getElementById("soloPrice").innerHTML = '연 190,000원 <span>(정가 290,000원)</span>';
-        document.getElementById("soloNote").textContent = "🎉 선착순 30명 평생 유지 · 2개월 무료 (월 15,830원 꼴)";
+        document.getElementById("soloPrice").innerHTML = '연 290,000원 <span>(2개월 무료 · 공식 정가)</span>';
+        document.getElementById("soloNote").textContent = "🔥 3개월 59,000원 특가는 와디즈 펀딩 단독 진행!";
         document.getElementById("duoTitle").textContent = "2인 연 구독";
         document.getElementById("duoPrice").innerHTML = '연 350,000원 <span>(정가 490,000원)</span>';
         document.getElementById("duoNote").textContent = "🎉 2인 기준 2개월 무료 혜택 적용 중";
@@ -860,8 +866,8 @@
         document.getElementById("teamNote").textContent = "🎉 5인 기준 2개월 무료 + 세금계산서 발행";
       } else {
         document.getElementById("soloTitle").textContent = "1인 요금제";
-        document.getElementById("soloPrice").innerHTML = '월 19,000원 <span>(정가 29,000원)</span>';
-        document.getElementById("soloNote").textContent = "🔥 선착순 30명 평생 유지 · 연 190,000원";
+        document.getElementById("soloPrice").innerHTML = '월 29,000원 <span>(공식 정가)</span>';
+        document.getElementById("soloNote").textContent = "🔥 3개월 59,000원 특가는 와디즈 펀딩 단독!";
         document.getElementById("duoTitle").textContent = "2인 요금제";
         document.getElementById("duoPrice").innerHTML = '월 35,000원 <span>(정가 49,000원)</span>';
         document.getElementById("duoNote").textContent = "🔥 1인당 월 17,500원 · 연 350,000원";
