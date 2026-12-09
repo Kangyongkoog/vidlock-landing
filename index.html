@@ -6,8 +6,8 @@
   <meta name="referrer" content="strict-origin-when-cross-origin" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'self' https: data: blob: file:; script-src 'self' 'unsafe-inline' https://3solve.kr https://*.firstpay.co.kr; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' https: data: blob: file:; connect-src 'self' https://3solve.kr https://*.firstpay.co.kr; frame-ancestors 'none'; base-uri 'self';" />
   <script>if (window.top !== window.self) { try { window.top.location = window.self.location; } catch(e) { document.documentElement.style.display = 'none'; } }</script>
-  <title>VIDLOCK — Zoom 화상회의 실시간 녹화·촬영 차단 솔루션</title>
-  <meta name="description" content="와풀 AI의 Zoom 화상회의 실시간 녹화·캡처·폰 촬영 차단 소프트웨어 VIDLOCK. 지금 1주 체험권(4,900원 · 인증 시 전액 환급) 및 구독자를 모집합니다." />
+  <title>VIDLOCK — Zoom 화상회의 녹화·캡처 차단 및 촬영 감지 솔루션</title>
+  <meta name="description" content="와풀 AI의 Zoom 화상회의 녹화·캡처 차단과 폰 촬영 감지 소프트웨어 VIDLOCK. 지금 1주 무료 체험(0원)과 학교·학원·기관 무료 시범 사용을 신청받고 있습니다." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -521,7 +521,7 @@
       <div class="hero-visual" role="img" aria-label="VIDLOCK Zoom 보호 화면 일러스트"></div>
       <div class="hero-content">
         <p class="hero-brand"><span>VIDLOCK</span></p>
-        <h1>Zoom 회의 녹화와 유출을 실시간으로 막는 보안 솔루션.</h1>
+        <h1>Zoom 회의 녹화와 유출을 실시간으로 줄이는 보안 솔루션.</h1>
         <p class="lead">와풀 AI의 실시간 녹화·촬영 차단 소프트웨어입니다. PC 녹화·캡처뿐 아니라 웹캠 AI 폰 감지와 포렌식 워터마크로 소중한 강의를 지킵니다. 지금 1주 무료 체험으로 직접 경험해 보세요.</p>
         <div class="cta-row">
           <a class="btn btn-primary" href="#subscribe">🎁 1주 무료 체험 신청 (0원)</a>
@@ -538,7 +538,7 @@
         <h2 class="section-title reveal">지금 바로 실전 강의에 적용할 수 있는 완성형 보안 앱입니다.</h2>
         <div class="building-grid">
           <div class="reveal">
-            <p class="section-desc">VIDLOCK은 Zoom 화상회의 중 화면 녹화·캡처를 실시간으로 감지하고, 회의 화면을 잠가 유출을 막는 데스크톱 보안 앱입니다. 교육·컨설팅·기업 회의 현장에서 지금 바로 사용하실 수 있습니다.</p>
+            <p class="section-desc">VIDLOCK은 Zoom 화상회의 중 화면 녹화·캡처를 실시간으로 감지하고, 회의 화면을 가려 유출을 줄이는 데스크톱 보안 앱입니다. 교육·컨설팅·기업 회의 현장에서 지금 바로 사용하실 수 있습니다.</p>
             <ul class="building-list">
               <li>호스트용 Desktop 앱 + 참가자용 무료 앱 구조 (호스트는 본인 강의 녹화 허용 스위치 탑재)</li>
               <li>Zoom 초대 링크로 보호 모드 참가</li>
@@ -623,10 +623,10 @@
             <span class="shield-tag" style="background:#10b981;color:#042f2e">VIDLOCK 실시간 통합 보호</span>
             <h3 style="margin-top:10px">비디락 (VIDLOCK Desktop &amp; Participant)</h3>
             <ul class="compare-list">
-              <li><span style="color:#6ee7b7;font-weight:700">✓</span> 실시간 Zoom 회의 화면 OS 레벨 캡처·녹화 원천 차단</li>
+              <li><span style="color:#6ee7b7;font-weight:700">✓</span> 실시간 Zoom 회의 화면 OS 레벨 캡처·녹화 차단</li>
               <li><span style="color:#6ee7b7;font-weight:700">✓</span> 국산·글로벌 녹화기 1초 감시 + 웹캠 AI 휴대폰 촬영 즉시 블랙아웃</li>
               <li><span style="color:#6ee7b7;font-weight:700">✓</span> 온라인 시험 모드 (AI·학술 사이트 차단 + AI 커닝 교란 + 단축키 제한)</li>
-              <li><span style="color:#6ee7b7;font-weight:700">✓</span> 호스트만 월 19,000원부터 · <strong>수강생(참가자)은 인원 무제한 무료</strong></li>
+              <li><span style="color:#6ee7b7;font-weight:700">✓</span> 호스트만 구독 · <strong>수강생(참가자)은 인원 무제한 무료</strong></li>
             </ul>
           </div>
         </div>
@@ -812,9 +812,13 @@
               <label for="msg">하고 싶은 말 (선택)</label>
               <textarea id="msg" name="msg" placeholder="예: 월 20명 Zoom 수업, 출시 일정 궁금합니다"></textarea>
             </div>
+            <div class="field" style="display:flex;flex-direction:row;align-items:flex-start;gap:8px">
+              <input id="agreePrivacy" name="agreePrivacy" type="checkbox" required style="width:auto;margin-top:4px;flex:none" />
+              <label for="agreePrivacy" style="font-size:0.86rem;line-height:1.5">[필수] <a href="terms.html#privacy" target="_blank" style="color:#9fe8dc;text-decoration:underline">개인정보 처리방침</a>에 동의합니다. (수집: 이름, 기관, 휴대폰 번호, 이메일 / 목적: 체험 키 발송과 문의 응대 / 보유: 목적 달성 후 지체 없이 파기)</label>
+            </div>
             <button class="btn btn-primary" type="button" id="cardPayBtn" hidden style="display:none;color:#fff;width:100%">💳 바로 카드결제하기 (퍼스트페이)</button>
             <button class="btn btn-primary" type="submit" style="width:100%;font-size:1.05rem;padding:15px;background:#0d9f8c;color:#fff;font-weight:700">🚀 1주일 무료 체험 신청하기 (키 문자 수령)</button>
-            <p class="form-note">🎁 <strong>신청 즉시 담당자 확인 후 강사용·학생용 다운로드 링크와 1주일 정품 체험 키를 문자로 전송해 드립니다.</strong> (유료 정기 구독을 원하시는 경우에만 결제선생 청구서가 발송됩니다)</p>
+            <p class="form-note">🎁 <strong>신청 즉시 담당자 확인 후 강사용·학생용 다운로드 링크와 1주일 정품 체험 키를 문자로 전송해 드립니다.</strong></p>
             <div class="form-ok" id="formOk">메일 창을 열었습니다. 전송해 주시면 접수됩니다.</div>
           </form>
           <div class="reveal">
@@ -839,7 +843,7 @@
   <footer>
     <div class="wrap footer-inner">
       <div><strong>VIDLOCK</strong> · 와풀 AI 교육연구소</div>
-      <div>사업자 477-14-02961 · 대표 강용국 · 통신판매업 2026-서울서초-1854 · 문의 010-7416-0979 (<a href="mailto:kangyg0612@naver.com" style="color:#9fe8dc">kangyg0612@naver.com</a>) · <a href="manual.html" style="color:#9fe8dc">사용 설명서</a></div>
+      <div>사업자 477-14-02961 · 대표 강용국 · 통신판매업 2026-서울서초-1854 · 문의 010-7416-0979 (<a href="mailto:kangyg0612@naver.com" style="color:#9fe8dc">kangyg0612@naver.com</a>) · <a href="manual.html" style="color:#9fe8dc">사용 설명서</a> · <a href="terms.html#terms" style="color:#9fe8dc">이용약관</a> · <a href="terms.html#refund" style="color:#9fe8dc">환불정책</a> · <a href="terms.html#privacy" style="color:#9fe8dc">개인정보처리방침</a><br /><span style="opacity:.75;font-size:.82rem">※ 완전한 차단을 보장하지 않으며, 웹캠에 보이는 기기만 감지합니다. 기능과 성능은 사용 환경에 따라 다를 수 있습니다.</span></div>
     </div>
   </footer>
 
@@ -923,7 +927,7 @@
           <a href="${mailUrl}" style="background:#1e293b;color:#fff;padding:8px 14px;border-radius:8px;font-weight:700;font-size:0.85rem;text-decoration:none">📧 kangyg0612@naver.com 메일 열기</a>
         </div>
         <span style="font-size:0.82rem;color:rgba(255,255,255,0.85);display:block;margin-top:8px">
-        ※ 창이 열리지 않을 경우 신청 내용이 <strong>클립보드에 자동 복사</strong>되었으니, 대표번호 <strong>010-7416-0979</strong> 문자 또는 <strong>kangyg0612@naver.com</strong>으로 붙여넣어 보내주시면 즉시 결제선생 청구서를 발송해 드립니다.
+        ※ 창이 열리지 않을 경우 신청 내용이 <strong>클립보드에 자동 복사</strong>되었으니, 대표번호 <strong>010-7416-0979</strong> 문자 또는 <strong>kangyg0612@naver.com</strong>으로 붙여넣어 보내주시면 확인 후 안내해 드립니다.
         </span>
       `;
       formOk.classList.add("show");
