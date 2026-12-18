@@ -478,15 +478,15 @@
               alt="VIDLOCK Zoom 실시간 강의 보호 및 스마트폰 촬영 감지·경고"
             />
           </div>
-          <div class="floating-badge fb-bottom">🛡️ OS DWM 화면 보호 + AI 카메라 감시 작동 중</div>
+          <div class="floating-badge fb-bottom">🛡️ OS DWM 화면 보호 + 웹캠 AI 폰 감지 작동 중</div>
         </div>
       </div>
 
       <!-- 프리미엄 핵심 지표 바 -->
       <div class="stats-bar">
         <div class="stat-item">
-          <div class="stat-num">1초 이내</div>
-          <div class="stat-label">녹화·캡처 및 휴대폰 촬영 즉시 블랙아웃</div>
+          <div class="stat-num">수 초 이내</div>
+          <div class="stat-label">녹화·캡처 프로그램 감지 및 웹캠 폰 감지 시 화면 가림</div>
         </div>
         <div class="stat-item">
           <div class="stat-num">반경 15m</div>
@@ -563,11 +563,11 @@
           </div>
           <div class="photo-body">
             <div>
-              <h3>스마트폰 카메라 촬영 즉시 감지 &amp; 포렌식 워터마크</h3>
-              <p>수강생이 모니터에 휴대폰 카메라를 드는 순간 웹캠 AI가 렌즈를 포착해 1초 만에 화면을 잠그고, 실명·번호 워터마크로 유출자를 끝까지 추적합니다.</p>
+              <h3>웹캠에 보이는 폰 감지·경고 &amp; 포렌식 워터마크</h3>
+              <p>수강생이 웹캠에 보이는 위치에서 휴대폰을 들면 웹캠 AI가 폰을 감지해 경고하고 화면을 가리며, 실명·번호 워터마크로 유출 경로를 추적하는 데 도움을 줍니다. (웹캠 화면 밖 촬영은 감지되지 않을 수 있습니다)</p>
             </div>
             <ul class="photo-points">
-              <li>✓ 웹캠 AI 스마트폰·카메라 실시간 탐지</li>
+              <li>✓ 웹캠 AI 스마트폰 실시간 감지·경고</li>
               <li>✓ 시청자 실명·IP·시각 동적 워터마크</li>
             </ul>
           </div>
@@ -586,7 +586,7 @@
           <div class="photo-body">
             <div>
               <h3>AI 스마트안경·스마트폰 시험 커닝 &amp; 비가시 AI 교란</h3>
-              <p>사람 눈에는 보이지 않고 AI 카메라만 읽는 '비가시 AI 교란 암호'를 화면에 입혀, 시험 문제를 찍어 AI에 넣어도 문제 풀이를 거부하게 만듭니다.</p>
+              <p>사람 눈에는 보이지 않고 AI가 읽는 '비가시 AI 교란 암호'를 화면에 입혀, 시험 문제를 찍어 AI에 넣어도 풀이를 어렵게 하도록 만든 기능입니다.</p>
             </div>
             <ul class="photo-points">
               <li>✓ 강사 PC 반경 15m 강의실 BLE 기기(스마트안경 등) 신호 레이더 탐지</li>
@@ -718,8 +718,8 @@
         title: "스마트폰 촬영 잠금 + 비가시 AI 커닝 교란 레이어",
         desc: "모니터에 휴대폰을 드는 순간 웹캠 AI가 감지해 화면을 끄고, 화면 속 비가시 AI 교란 암호가 사진 찍어 AI에 넣어도 풀이를 거부하게 만듭니다.",
         html: `<div style="font-size:2.6rem;margin-bottom:8px">📱 🛡️ 🤖</div>
-               <h3 style="font-size:1.45rem;color:#fbbf24;margin-bottom:8px">스마트폰 카메라 감지 블랙아웃 & AI 풀이 교란</h3>
-               <p style="color:#fde68a;font-size:0.95rem">✓ 웹캠 AI 휴대폰 렌즈 포착 → 1초 만에 시험지 숨김<br />✓ 비가시 프롬프트 교란 레이어 → AI 문제 인식 차단</p>`
+               <h3 style="font-size:1.45rem;color:#fbbf24;margin-bottom:8px">웹캠 폰 감지·화면 가림 & AI 풀이 교란</h3>
+               <p style="color:#fde68a;font-size:0.95rem">✓ 웹캠 AI 휴대폰 감지 → 경고 및 화면 가림<br />✓ 비가시 프롬프트 교란 레이어 → AI 문제 인식 방해</p>`
       },
       {
         locked: true,
@@ -1063,7 +1063,7 @@
         pCtx.fillStyle = '#ffffff';
         pCtx.font = '22px "Malgun Gothic", sans-serif';
         pCtx.fillText('• 비가시 AI 교란 암호 → 사진 찍어 AI에 넣어도 풀이 거부', 696, 355);
-        pCtx.fillText('• 휴대폰 카메라 드는 순간 웹캠 AI가 포착해 화면 잠금', 696, 405);
+        pCtx.fillText('• 웹캠에 보이는 휴대폰을 AI가 감지해 경고·화면 가림', 696, 405);
         pCtx.fillText('• 시험 중 생성형 AI 사이트 접속 차단·복사·인쇄 단축키 제한', 696, 455);
       } else if (pSceneIdx === 3) {
         const leftSec = Math.max(0, 60 - Math.floor(prog * 45));
